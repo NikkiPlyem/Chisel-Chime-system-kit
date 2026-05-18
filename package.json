@@ -1,0 +1,10 @@
+{
+  "name": "chisel-chime-system-guide",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:tokens": "node scripts/build-tokens.mjs",
+    "sync:adapters": "node scripts/sync-adapters.mjs",
+    "build": "npm run build:tokens && npm run sync:adapters"
+  }
+}

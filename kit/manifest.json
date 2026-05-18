@@ -1,0 +1,49 @@
+{
+  "name": "chisel-chime",
+  "version": "0.1.0",
+  "design": {
+    "rules": "design/DESIGN.md"
+  },
+  "tokens": {
+    "source": "tokens/figma.variables.json",
+    "css": "dist/tokens.css",
+    "resolved": "dist/tokens.resolved.json",
+    "reference": "dist/TOKENS.md",
+    "build": "npm run build:tokens"
+  },
+  "skills": [
+    {
+      "id": "chisel-chime-enterprise-ui",
+      "path": "skills/chisel-chime-enterprise-ui"
+    },
+    {
+      "id": "chisel-chime-token-sync",
+      "path": "skills/chisel-chime-token-sync"
+    }
+  ],
+  "agents": [
+    {
+      "id": "ui-builder",
+      "path": "agents/ui-builder.md"
+    },
+    {
+      "id": "token-steward",
+      "path": "agents/token-steward.md"
+    }
+  ],
+  "adapters": {
+    "cursor": {
+      "skillsDir": ".cursor/skills",
+      "rulesDir": ".cursor/rules"
+    },
+    "claude": {
+      "entry": "CLAUDE.md",
+      "skillsDir": ".claude/skills"
+    }
+  },
+  "future": {
+    "components": "packages/ui",
+    "storybook": "apps/storybook",
+    "figmaComponents": "figma/components.json"
+  }
+}

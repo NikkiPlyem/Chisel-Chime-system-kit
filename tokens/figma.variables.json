@@ -1,0 +1,5782 @@
+{
+  "meta": {
+    "fileName": "Design System",
+    "exportedAt": "2026-05-14T18:23:33.649Z",
+    "formatVersion": "1.0.0",
+    "pluginVersion": "1.0.0"
+  },
+  "collections": {
+    "VariableCollectionId:21:6033": {
+      "id": "VariableCollectionId:21:6033",
+      "name": "Primitive ",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "isExtension": false,
+      "key": "db19f0bb9f2ed91cf15e3884a4e922283344de86",
+      "defaultModeId": "21:0",
+      "modes": [
+        {
+          "name": "Mode 1",
+          "modeId": "21:0"
+        }
+      ],
+      "variableIds": [
+        "VariableID:27:6141",
+        "VariableID:523:54217",
+        "VariableID:523:54218",
+        "VariableID:523:54219",
+        "VariableID:523:54220",
+        "VariableID:523:78442",
+        "VariableID:523:54221",
+        "VariableID:523:54222",
+        "VariableID:523:54223",
+        "VariableID:523:54224",
+        "VariableID:523:54226",
+        "VariableID:523:54227",
+        "VariableID:523:54228",
+        "VariableID:523:54229",
+        "VariableID:523:78441",
+        "VariableID:523:54209",
+        "VariableID:523:54213",
+        "VariableID:523:54214",
+        "VariableID:523:54215",
+        "VariableID:523:54216",
+        "VariableID:27:6142",
+        "VariableID:27:6145",
+        "VariableID:27:6143",
+        "VariableID:27:6144",
+        "VariableID:27:6146",
+        "VariableID:27:6147",
+        "VariableID:27:6148",
+        "VariableID:27:6149",
+        "VariableID:27:6150",
+        "VariableID:27:6151",
+        "VariableID:27:6152",
+        "VariableID:27:6153",
+        "VariableID:523:78440",
+        "VariableID:21:6037",
+        "VariableID:531:78604",
+        "VariableID:531:78605",
+        "VariableID:531:78606",
+        "VariableID:531:78607",
+        "VariableID:531:78608",
+        "VariableID:531:78609",
+        "VariableID:531:78610",
+        "VariableID:531:78611",
+        "VariableID:531:78612",
+        "VariableID:531:78613",
+        "VariableID:531:78614",
+        "VariableID:21:6047",
+        "VariableID:21:6046",
+        "VariableID:21:6044",
+        "VariableID:21:6045",
+        "VariableID:21:6041",
+        "VariableID:21:6043",
+        "VariableID:21:6040",
+        "VariableID:21:6038",
+        "VariableID:21:6039",
+        "VariableID:21:6036",
+        "VariableID:21:6113",
+        "VariableID:21:6114",
+        "VariableID:21:6115",
+        "VariableID:21:6116",
+        "VariableID:21:6117",
+        "VariableID:21:6118",
+        "VariableID:21:6119",
+        "VariableID:528:78571",
+        "VariableID:528:78572",
+        "VariableID:528:78573",
+        "VariableID:21:6092",
+        "VariableID:21:6085",
+        "VariableID:27:6127",
+        "VariableID:27:6128",
+        "VariableID:27:6129",
+        "VariableID:27:6130",
+        "VariableID:27:6131",
+        "VariableID:27:6132",
+        "VariableID:27:6133",
+        "VariableID:528:78580",
+        "VariableID:528:78581",
+        "VariableID:528:78582",
+        "VariableID:21:6086",
+        "VariableID:21:6087",
+        "VariableID:21:6088",
+        "VariableID:21:6089",
+        "VariableID:21:6090",
+        "VariableID:21:6091",
+        "VariableID:528:78577",
+        "VariableID:528:78578",
+        "VariableID:528:78579",
+        "VariableID:21:6069",
+        "VariableID:27:6503",
+        "VariableID:528:78559",
+        "VariableID:528:78560",
+        "VariableID:528:78561",
+        "VariableID:528:78562",
+        "VariableID:528:78563",
+        "VariableID:528:78564",
+        "VariableID:528:78565",
+        "VariableID:528:78566",
+        "VariableID:528:78567",
+        "VariableID:528:78568",
+        "VariableID:528:78569",
+        "VariableID:27:6504",
+        "VariableID:27:6505",
+        "VariableID:27:6506",
+        "VariableID:27:6507",
+        "VariableID:27:6508",
+        "VariableID:27:6509",
+        "VariableID:528:78586",
+        "VariableID:528:78587",
+        "VariableID:528:78588",
+        "VariableID:27:6134",
+        "VariableID:27:6135",
+        "VariableID:27:6136",
+        "VariableID:27:6137",
+        "VariableID:27:6138",
+        "VariableID:27:6139",
+        "VariableID:27:6140",
+        "VariableID:529:78589",
+        "VariableID:529:78590",
+        "VariableID:529:78591",
+        "VariableID:21:6078",
+        "VariableID:21:6079",
+        "VariableID:21:6080",
+        "VariableID:21:6081",
+        "VariableID:21:6082",
+        "VariableID:21:6083",
+        "VariableID:21:6084",
+        "VariableID:529:78592",
+        "VariableID:529:78593",
+        "VariableID:529:78594",
+        "VariableID:21:6068",
+        "VariableID:21:6067",
+        "VariableID:21:6066",
+        "VariableID:21:6034",
+        "VariableID:21:6048",
+        "VariableID:21:6065",
+        "VariableID:528:78583",
+        "VariableID:528:78584",
+        "VariableID:528:78585",
+        "VariableID:21:6093",
+        "VariableID:21:6094",
+        "VariableID:21:6095",
+        "VariableID:21:6096",
+        "VariableID:21:6097",
+        "VariableID:21:6098",
+        "VariableID:528:78574",
+        "VariableID:528:78575",
+        "VariableID:528:78576",
+        "VariableID:21:6106",
+        "VariableID:27:6120",
+        "VariableID:27:6121",
+        "VariableID:27:6122",
+        "VariableID:27:6123",
+        "VariableID:27:6124",
+        "VariableID:27:6125",
+        "VariableID:27:6126",
+        "VariableID:530:78598",
+        "VariableID:530:78599",
+        "VariableID:530:78600",
+        "VariableID:21:6107",
+        "VariableID:21:6108",
+        "VariableID:21:6109",
+        "VariableID:21:6110",
+        "VariableID:21:6111",
+        "VariableID:21:6112",
+        "VariableID:530:78595",
+        "VariableID:530:78596",
+        "VariableID:530:78597"
+      ]
+    },
+    "VariableCollectionId:21:6035": {
+      "id": "VariableCollectionId:21:6035",
+      "name": "Tokens",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "isExtension": false,
+      "key": "f3dbfcdcca82812f0462d2bd9470410cf60b3b8d",
+      "defaultModeId": "21:1",
+      "modes": [
+        {
+          "name": "Light Mode",
+          "modeId": "21:1"
+        },
+        {
+          "name": "Dark Mode",
+          "modeId": "423:0"
+        }
+      ],
+      "variableIds": [
+        "VariableID:27:6154",
+        "VariableID:27:6166",
+        "VariableID:27:6513",
+        "VariableID:27:6514",
+        "VariableID:27:6512",
+        "VariableID:27:6517",
+        "VariableID:27:6167",
+        "VariableID:27:6511",
+        "VariableID:27:6518",
+        "VariableID:27:6519",
+        "VariableID:27:6155",
+        "VariableID:27:6156",
+        "VariableID:27:6157",
+        "VariableID:27:6158",
+        "VariableID:27:6159",
+        "VariableID:32:6651",
+        "VariableID:27:6510",
+        "VariableID:32:6526",
+        "VariableID:128:43765",
+        "VariableID:564:140250",
+        "VariableID:564:140242",
+        "VariableID:564:140247",
+        "VariableID:589:9225",
+        "VariableID:27:6160",
+        "VariableID:27:6162",
+        "VariableID:27:6163",
+        "VariableID:27:6164",
+        "VariableID:27:6165",
+        "VariableID:27:6521",
+        "VariableID:27:6522",
+        "VariableID:27:6523",
+        "VariableID:27:6524",
+        "VariableID:27:6525",
+        "VariableID:27:6170",
+        "VariableID:27:6171",
+        "VariableID:579:75757",
+        "VariableID:579:75758",
+        "VariableID:27:6161",
+        "VariableID:567:141695",
+        "VariableID:570:141807",
+        "VariableID:570:141808",
+        "VariableID:570:141809",
+        "VariableID:32:6652",
+        "VariableID:32:6653",
+        "VariableID:553:140156",
+        "VariableID:32:6655",
+        "VariableID:32:8923",
+        "VariableID:32:6656",
+        "VariableID:32:6657",
+        "VariableID:32:6658",
+        "VariableID:32:6659",
+        "VariableID:32:6660",
+        "VariableID:32:6661",
+        "VariableID:32:6662",
+        "VariableID:50:16213",
+        "VariableID:50:16214",
+        "VariableID:50:16215",
+        "VariableID:572:141822",
+        "VariableID:572:141823",
+        "VariableID:572:141824",
+        "VariableID:572:141825",
+        "VariableID:579:75748",
+        "VariableID:579:75749",
+        "VariableID:579:75750",
+        "VariableID:579:75754",
+        "VariableID:579:75756",
+        "VariableID:584:104265",
+        "VariableID:584:104266",
+        "VariableID:584:104269",
+        "VariableID:584:104707",
+        "VariableID:584:104708",
+        "VariableID:584:104709",
+        "VariableID:584:104710",
+        "VariableID:599:106607",
+        "VariableID:599:106608",
+        "VariableID:599:106609",
+        "VariableID:599:106611",
+        "VariableID:599:106612"
+      ]
+    },
+    "VariableCollectionId:593:9232": {
+      "id": "VariableCollectionId:593:9232",
+      "name": "Shadow",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "isExtension": false,
+      "key": "ae3606486af1fb8c2b65592f76e2a81801cc0b7e",
+      "defaultModeId": "593:0",
+      "modes": [
+        {
+          "name": "Mode 1",
+          "modeId": "593:0"
+        }
+      ],
+      "variableIds": [
+        "VariableID:593:9233",
+        "VariableID:593:9234",
+        "VariableID:593:9239",
+        "VariableID:593:9240",
+        "VariableID:593:9235",
+        "VariableID:593:9236"
+      ]
+    }
+  },
+  "variables": {
+    "VariableID:21:6034": {
+      "id": "VariableID:21:6034",
+      "name": "Color/Green/500",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "da535264dd1cbda1f4ab5e2132fd3856d01946c3",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.29411765933036804,
+          "g": 0.7137255072593689,
+          "b": 0.26274511218070984,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6036": {
+      "id": "VariableID:21:6036",
+      "name": "Color/Neutral Light/1000",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "dc573b943b12284a6b454a6200af076632e8a7e0",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.06666667014360428,
+          "g": 0.06666667014360428,
+          "b": 0.06666667014360428,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6037": {
+      "id": "VariableID:21:6037",
+      "name": "Color/Neutral Light/0",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "6b5b2e8777564ae39b24ed4164652b4c291478f8",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6038": {
+      "id": "VariableID:21:6038",
+      "name": "Color/Neutral Light/800",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "4e95fcec56cb3378cec7f82e887ea0df727dc0e1",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.2666666805744171,
+          "g": 0.2666666805744171,
+          "b": 0.2666666805744171,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6039": {
+      "id": "VariableID:21:6039",
+      "name": "Color/Neutral Light/900",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "7aaaa483ae19aecb202a5df589aa38a47d140cdf",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.13333334028720856,
+          "g": 0.13333334028720856,
+          "b": 0.13333334028720856,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6040": {
+      "id": "VariableID:21:6040",
+      "name": "Color/Neutral Light/700",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "063770f36b01152c9ae8476cbb3fea2710438941",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.33725491166114807,
+          "g": 0.33725491166114807,
+          "b": 0.33725491166114807,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6041": {
+      "id": "VariableID:21:6041",
+      "name": "Color/Neutral Light/500",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "367165481500f8b083813e24a68fad202126ce44",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.6705882549285889,
+          "g": 0.6705882549285889,
+          "b": 0.6705882549285889,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6043": {
+      "id": "VariableID:21:6043",
+      "name": "Color/Neutral Light/600",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "f8ef7fe5717300ed04a8af2cf6071979b2aafc1b",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.6039215922355652,
+          "g": 0.6039215922355652,
+          "b": 0.6039215922355652,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6044": {
+      "id": "VariableID:21:6044",
+      "name": "Color/Neutral Light/300",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "54c667e5d7b7cb4b9d28d82f4a27f282cb18543e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.8470588326454163,
+          "g": 0.8470588326454163,
+          "b": 0.8470588326454163,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6045": {
+      "id": "VariableID:21:6045",
+      "name": "Color/Neutral Light/400",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "905a0947cbcb78f092c9e4c2ab5d9d697649858d",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.7686274647712708,
+          "g": 0.7686274647712708,
+          "b": 0.7686274647712708,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6046": {
+      "id": "VariableID:21:6046",
+      "name": "Color/Neutral Light/200",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "1624033dd6dbe63863dd86abdd023d3063e7fe68",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9176470637321472,
+          "g": 0.9176470637321472,
+          "b": 0.9176470637321472,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6047": {
+      "id": "VariableID:21:6047",
+      "name": "Color/Neutral Light/100",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "3e7f5bb34056a3702a3c951fb699125ec4988f10",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9764705896377563,
+          "g": 0.9764705896377563,
+          "b": 0.9764705896377563,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6048": {
+      "id": "VariableID:21:6048",
+      "name": "Color/Green/600",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "b21e74ecfc249027705fdd78b026aafb0136d191",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.2666666805744171,
+          "g": 0.6431372761726379,
+          "b": 0.23529411852359772,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6065": {
+      "id": "VariableID:21:6065",
+      "name": "Color/Green/700",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "8324ba18259253ecdf81c32a2a6e991b0597989a",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.23529411852359772,
+          "g": 0.572549045085907,
+          "b": 0.21176470816135406,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6066": {
+      "id": "VariableID:21:6066",
+      "name": "Color/Green/400",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "28c26417fc58b14e0a98d9945953f36f62d99cc2",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.364705890417099,
+          "g": 0.7411764860153198,
+          "b": 0.33725491166114807,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6067": {
+      "id": "VariableID:21:6067",
+      "name": "Color/Green/300",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "ffc719ae42fca3561da7af540256e8bfde92cccf",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.43529412150382996,
+          "g": 0.772549033164978,
+          "b": 0.4117647111415863,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6068": {
+      "id": "VariableID:21:6068",
+      "name": "Color/Green/200",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "1c9bfdb44fdef5723ee9733c307d5bde31f3cfaf",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.5058823823928833,
+          "g": 0.800000011920929,
+          "b": 0.48235294222831726,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6069": {
+      "id": "VariableID:21:6069",
+      "name": "Color/Green/100",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "9770566a29cbe17ebd5b7d0e78671f52b0954c2c",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.8274509906768799,
+          "g": 0.9254902005195618,
+          "b": 0.8196078538894653,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6078": {
+      "id": "VariableID:21:6078",
+      "name": "Color/Blue/100",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "3bacd0ffe97ba29a077059d363005c8f0727a059",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.8784313797950745,
+          "g": 0.9333333373069763,
+          "b": 0.9725490212440491,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6079": {
+      "id": "VariableID:21:6079",
+      "name": "Color/Blue/200",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "63ee6a11d1760c9d7f93ef4b868c0218a31f01f1",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.4470588266849518,
+          "g": 0.7019608020782471,
+          "b": 0.9411764740943909,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6080": {
+      "id": "VariableID:21:6080",
+      "name": "Color/Blue/300",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "128bf57f8bdd9634b2e573c0caf5947ced144d74",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.35686275362968445,
+          "g": 0.6392157077789307,
+          "b": 0.929411768913269,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6081": {
+      "id": "VariableID:21:6081",
+      "name": "Color/Blue/400",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "eddb62d87cb09435e923fab92da262e1e9d40f4e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.29411765933036804,
+          "g": 0.5803921818733215,
+          "b": 0.9137254953384399,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6082": {
+      "id": "VariableID:21:6082",
+      "name": "Color/Blue/500",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "9aa14ecaf2217e2098bb100dda3726dba870082f",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.29019609093666077,
+          "g": 0.5647059082984924,
+          "b": 0.886274516582489,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6083": {
+      "id": "VariableID:21:6083",
+      "name": "Color/Blue/600",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "a6062725e2c81340c5ac0233b5e40d2f76310f2c",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.20000000298023224,
+          "g": 0.4274509847164154,
+          "b": 0.8078431487083435,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6084": {
+      "id": "VariableID:21:6084",
+      "name": "Color/Blue/700",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "2558eab8c74ac6b2a7c731b96a606d35402d3776",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.14901961386203766,
+          "g": 0.3686274588108063,
+          "b": 0.7450980544090271,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6085": {
+      "id": "VariableID:21:6085",
+      "name": "Color/Orange/100",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "ecab0872e633da581b294f7ee183829f15556e8d",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 1,
+          "g": 0.9450980424880981,
+          "b": 0.7843137383460999,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6086": {
+      "id": "VariableID:21:6086",
+      "name": "Color/Orange/200",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "efd9e05dcc5243aaa07664253fdb73b96e21632e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9333333373069763,
+          "g": 0.7803921699523926,
+          "b": 0.5960784554481506,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6087": {
+      "id": "VariableID:21:6087",
+      "name": "Color/Orange/300",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "90cbee864e8ef2081747a78011ea181e63c0e953",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.8980392217636108,
+          "g": 0.6745098233222961,
+          "b": 0.3960784375667572,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6088": {
+      "id": "VariableID:21:6088",
+      "name": "Color/Orange/400",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "33c82f1655e59b5e4713d7e9de0232e493472e46",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.8666666746139526,
+          "g": 0.5647059082984924,
+          "b": 0.20000000298023224,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6089": {
+      "id": "VariableID:21:6089",
+      "name": "Color/Orange/500",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "47c75e71e903b6e8ed43c0ab2f591224092ba059",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.8313725590705872,
+          "g": 0.4588235318660736,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6090": {
+      "id": "VariableID:21:6090",
+      "name": "Color/Orange/600",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "02dd39b9fda32b10760d8df940af58261079ce74",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.7490196228027344,
+          "g": 0.4117647111415863,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6091": {
+      "id": "VariableID:21:6091",
+      "name": "Color/Orange/700",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "17f525533f9172bc29579466fdf414cc8ad6bfaa",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.6666666865348816,
+          "g": 0.3686274588108063,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6092": {
+      "id": "VariableID:21:6092",
+      "name": "Color/Pink/100",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "2844e20d7f4fdb0d7d47cdcde1cd3ec2421d95bb",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9803921580314636,
+          "g": 0.8666666746139526,
+          "b": 0.9215686321258545,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6093": {
+      "id": "VariableID:21:6093",
+      "name": "Color/Pink/200",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "f47c842f44c64b4bd9df729ee254cb38e1e43701",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9411764740943909,
+          "g": 0.6705882549285889,
+          "b": 0.8078431487083435,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6094": {
+      "id": "VariableID:21:6094",
+      "name": "Color/Pink/300",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "e4fca22513626160f138bc4f12026e3134348186",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.8784313797950745,
+          "g": 0.3843137323856354,
+          "b": 0.6313725709915161,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6095": {
+      "id": "VariableID:21:6095",
+      "name": "Color/Pink/400",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "0a5cc8f986d5ef951b036348611ce85e421a9ad8",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.8392156958580017,
+          "g": 0.20000000298023224,
+          "b": 0.5215686559677124,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6096": {
+      "id": "VariableID:21:6096",
+      "name": "Color/Pink/500",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "e482e5ef75ddb359f63f0ec9d883913a2348dc2c",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.800000011920929,
+          "g": 0,
+          "b": 0.4000000059604645,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6097": {
+      "id": "VariableID:21:6097",
+      "name": "Color/Pink/600",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "2a294ad6cb5dab333bc257894e052d52858d394e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.7215686440467834,
+          "g": 0,
+          "b": 0.3607843220233917,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6098": {
+      "id": "VariableID:21:6098",
+      "name": "Color/Pink/700",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "eacc5d588146c679090387fd43e875cd499836da",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.6392157077789307,
+          "g": 0,
+          "b": 0.32156863808631897,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6106": {
+      "id": "VariableID:21:6106",
+      "name": "Color/Blue Grey/100",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "2906e1a15fc5462625fd2a10ef6b9b7ef576091c",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9215686321258545,
+          "g": 0.9490196108818054,
+          "b": 0.9725490212440491,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6107": {
+      "id": "VariableID:21:6107",
+      "name": "Color/Blue Grey/200",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "46c3d343c0fccfaec55f622eaa07b426ca890b95",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.6431372761726379,
+          "g": 0.6980392336845398,
+          "b": 0.7490196228027344,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6108": {
+      "id": "VariableID:21:6108",
+      "name": "Color/Blue Grey/300",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "886875b35ccaba0de651627c240c8cae066b0c5b",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.5215686559677124,
+          "g": 0.6000000238418579,
+          "b": 0.6627451181411743,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6109": {
+      "id": "VariableID:21:6109",
+      "name": "Color/Blue Grey/400",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "ccc1275af5d7e96a4a9acfb063105fb3ceb4ba49",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.4627451002597809,
+          "g": 0.5490196347236633,
+          "b": 0.6235294342041016,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6110": {
+      "id": "VariableID:21:6110",
+      "name": "Color/Blue Grey/500",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "230fd33a17c730fa1062e7235f0bb3fbb904719e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.40392157435417175,
+          "g": 0.49803921580314636,
+          "b": 0.5803921818733215,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6111": {
+      "id": "VariableID:21:6111",
+      "name": "Color/Blue Grey/600",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "6834863de7b660e7a3f068b698fe71c332a8135f",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.364705890417099,
+          "g": 0.4470588266849518,
+          "b": 0.5215686559677124,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6112": {
+      "id": "VariableID:21:6112",
+      "name": "Color/Blue Grey/700",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "b915c48f6646afed469422d59d90e8da36abdf35",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.32156863808631897,
+          "g": 0.4000000059604645,
+          "b": 0.4627451002597809,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6113": {
+      "id": "VariableID:21:6113",
+      "name": "Color/Red/100",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "a44e7026cc30dc6bc1ab52252994c6a08176d69d",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9960784316062927,
+          "g": 0.9254902005195618,
+          "b": 0.9215686321258545,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6114": {
+      "id": "VariableID:21:6114",
+      "name": "Color/Red/200",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "a3cc22525b2cf706fa53c2f607626441b7541d02",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9764705896377563,
+          "g": 0.7058823704719543,
+          "b": 0.686274528503418,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6115": {
+      "id": "VariableID:21:6115",
+      "name": "Color/Red/300",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "26f2fb4eae1a29986e2fb0652c4fdd7179806c98",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9647058844566345,
+          "g": 0.5607843399047852,
+          "b": 0.5333333611488342,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6116": {
+      "id": "VariableID:21:6116",
+      "name": "Color/Red/400",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d543984a90b5587d006ae00713e0f657f76903b4",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9529411792755127,
+          "g": 0.4117647111415863,
+          "b": 0.3764705955982208,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6117": {
+      "id": "VariableID:21:6117",
+      "name": "Color/Red/500",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "39fbe48315334075d076f6fcc47ee996f855f004",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9411764740943909,
+          "g": 0.2666666805744171,
+          "b": 0.21960784494876862,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6118": {
+      "id": "VariableID:21:6118",
+      "name": "Color/Red/600",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "804137e886055d1bf9a22b8ce8e556f5dadc6085",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.8470588326454163,
+          "g": 0.239215686917305,
+          "b": 0.19607843458652496,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:21:6119": {
+      "id": "VariableID:21:6119",
+      "name": "Color/Red/700",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "0a6de50f4f79c8782989bb15811869aa60a64fbb",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.7529411911964417,
+          "g": 0.21176470816135406,
+          "b": 0.1764705926179886,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6120": {
+      "id": "VariableID:27:6120",
+      "name": "Color/Purple/100",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "654768cbd2e213a2b4a360cf11115365958103b1",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.95686274766922,
+          "g": 0.9215686321258545,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6121": {
+      "id": "VariableID:27:6121",
+      "name": "Color/Purple/200",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "09073c725da1655e0785e82c71e47d9e97392fb0",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9137254953384399,
+          "g": 0.843137264251709,
+          "b": 0.9960784316062927,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6122": {
+      "id": "VariableID:27:6122",
+      "name": "Color/Purple/300",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "4e953308794630b7bd4ca4aec08023f810118e4e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.8392156958580017,
+          "g": 0.7333333492279053,
+          "b": 0.9843137264251709,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6123": {
+      "id": "VariableID:27:6123",
+      "name": "Color/Purple/400",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "c1e9445d90eedaf34dbe446f154733042b86ea6f",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.7137255072593689,
+          "g": 0.572549045085907,
+          "b": 0.9647058844566345,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6124": {
+      "id": "VariableID:27:6124",
+      "name": "Color/Purple/500",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "a9e91aa525e1b7f5d9be235cd5fc9b913daefbb9",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.6196078658103943,
+          "g": 0.46666666865348816,
+          "b": 0.929411768913269,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6125": {
+      "id": "VariableID:27:6125",
+      "name": "Color/Purple/600",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "0d9f10f9a24e67a3fbab2ec85ea500c52ece9350",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.5568627715110779,
+          "g": 0.41960784792900085,
+          "b": 0.8352941274642944,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6126": {
+      "id": "VariableID:27:6126",
+      "name": "Color/Purple/700",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "42b250a33eb84d7007068a63c86fe55f752605e9",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.4941176474094391,
+          "g": 0.37254902720451355,
+          "b": 0.7450980544090271,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6127": {
+      "id": "VariableID:27:6127",
+      "name": "Color/Yellow/100",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "20acdd016bd6c57f936fe6b496dcc687a33d2538",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9960784316062927,
+          "g": 0.9960784316062927,
+          "b": 0.800000011920929,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6128": {
+      "id": "VariableID:27:6128",
+      "name": "Color/Yellow/200",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "9751190c9609f2ca06d468c25b1237bf0f117dfa",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9921568632125854,
+          "g": 0.9921568632125854,
+          "b": 0.6000000238418579,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6129": {
+      "id": "VariableID:27:6129",
+      "name": "Color/Yellow/300",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "b22a4c2b3e0eeb021177238ac261121772d98d3f",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9843137264251709,
+          "g": 0.9843137264251709,
+          "b": 0.3019607961177826,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6130": {
+      "id": "VariableID:27:6130",
+      "name": "Color/Yellow/400",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "a9c6ae348cc9dd495e3196501d5f12a2ca67c3ed",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9960784316062927,
+          "g": 1,
+          "b": 0.11764705926179886,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6131": {
+      "id": "VariableID:27:6131",
+      "name": "Color/Yellow/500",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d35bd19fb9f13a7c4fdc86c2f451a4bffb4b3d6d",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9764705896377563,
+          "g": 0.9764705896377563,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6132": {
+      "id": "VariableID:27:6132",
+      "name": "Color/Yellow/600",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "660b83ef93669a85ed5bfc790b3ee5cda7f4867d",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.8784313797950745,
+          "g": 0.8784313797950745,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6133": {
+      "id": "VariableID:27:6133",
+      "name": "Color/Yellow/700",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "e268eb20e4a9e0502c7b1684c6358bbab4b98cdb",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.7803921699523926,
+          "g": 0.7803921699523926,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6134": {
+      "id": "VariableID:27:6134",
+      "name": "Color/Light Blue/100",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "c9e5820d7795aa7c537a40528c75ae7d6db564b7",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.8784313797950745,
+          "g": 0.9490196108818054,
+          "b": 0.9960784316062927,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6135": {
+      "id": "VariableID:27:6135",
+      "name": "Color/Light Blue/200",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "6ad852b94bf6ded5951b8f2aae60ba32d9119864",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.7254902124404907,
+          "g": 0.9019607901573181,
+          "b": 0.9960784316062927,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6136": {
+      "id": "VariableID:27:6136",
+      "name": "Color/Light Blue/300",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "3c88bdfc6d5a0f8dcbb6c8983e0cc323b885ce19",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.48627451062202454,
+          "g": 0.8313725590705872,
+          "b": 0.9921568632125854,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6137": {
+      "id": "VariableID:27:6137",
+      "name": "Color/Light Blue/400",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "c409f898e161d11273c340e59f7c38abdac7c5bc",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.21176470816135406,
+          "g": 0.7490196228027344,
+          "b": 0.9803921580314636,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6138": {
+      "id": "VariableID:27:6138",
+      "name": "Color/Light Blue/500",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "0ae090bc55fd607275e57ff4ea7a0f72f6328356",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.04313725605607033,
+          "g": 0.6470588445663452,
+          "b": 0.9254902005195618,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6139": {
+      "id": "VariableID:27:6139",
+      "name": "Color/Light Blue/600",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "6b4c6082515d78e45827b2308ee7112301f4222f",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.03921568766236305,
+          "g": 0.5843137502670288,
+          "b": 0.8313725590705872,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6140": {
+      "id": "VariableID:27:6140",
+      "name": "Color/Light Blue/700",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "cdb6a60957feafcf13b97a3985d50866441145f5",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.03529411926865578,
+          "g": 0.5176470875740051,
+          "b": 0.7411764860153198,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6141": {
+      "id": "VariableID:27:6141",
+      "name": "Spacing/1",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "7f57eca45fa89d7595eb93337000a54376310aec",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 4
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6142": {
+      "id": "VariableID:27:6142",
+      "name": "Spacing/2",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "870d7c69a8564269808bca7c9bcfe7c43ab74fa0",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 6
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6143": {
+      "id": "VariableID:27:6143",
+      "name": "Spacing/4",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "7927a8e5e5b1cd03059ca68b31a54a75e54e6245",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 12
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6144": {
+      "id": "VariableID:27:6144",
+      "name": "Spacing/5",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "f416c42f28cac83da2cf607cbeb204f333afb3af",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 16
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6145": {
+      "id": "VariableID:27:6145",
+      "name": "Spacing/3",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "98a6fdaf7757c02c4722ef12ef1b7f6e8197932d",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 8
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6146": {
+      "id": "VariableID:27:6146",
+      "name": "Spacing/6",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d5740240974ac29498cd339fa77ede0fef00e063",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 24
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6147": {
+      "id": "VariableID:27:6147",
+      "name": "Spacing/7",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "12953dd8fa48ba838fda77954004ae02287f4d2e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 32
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6148": {
+      "id": "VariableID:27:6148",
+      "name": "Spacing/8",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "096f9c06e5bee773ca0559aef99fcf36ebdf92d0",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 40
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6149": {
+      "id": "VariableID:27:6149",
+      "name": "Spacing/9",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "62fc81864c709eddc63ba40c62f817fbbaf5bf3c",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 48
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6150": {
+      "id": "VariableID:27:6150",
+      "name": "Spacing/10",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "c1c23ad0e09a77f9718d84f71f197c7fe4513ad0",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 56
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6151": {
+      "id": "VariableID:27:6151",
+      "name": "Spacing/11",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "cec9de2d3fc3cf2dc6d544273e334f69788ffd8d",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 64
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6152": {
+      "id": "VariableID:27:6152",
+      "name": "Spacing/12",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "f8d57d1c1e7eb83f05563decd2b8af92a19e73b9",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 72
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6153": {
+      "id": "VariableID:27:6153",
+      "name": "Spacing/13",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "40686087d25cd19175a529c00215ba1145a7a141",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 80
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6154": {
+      "id": "VariableID:27:6154",
+      "name": "Surface/Primary",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "8936f71ee4275e93bfcf7f5f93f71dcf44c4172e",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6037"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78604"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6155": {
+      "id": "VariableID:27:6155",
+      "name": "Text/Primary",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "04017d32859ad99415f37971cc35def1877c1147",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6036"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78614"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6156": {
+      "id": "VariableID:27:6156",
+      "name": "Text/Secondary",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "a03b7d707256777c487759d88efe4ead51b8e59c",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6040"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78611"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6157": {
+      "id": "VariableID:27:6157",
+      "name": "Text/Sublte",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d11ee3bb1785c64976f6008985c0ccecedae4d58",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6044"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78608"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6158": {
+      "id": "VariableID:27:6158",
+      "name": "Text/Invert",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "01e009e4dc398a6272002f82503679313b9f1ee2",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6037"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6039"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6159": {
+      "id": "VariableID:27:6159",
+      "name": "Text/Brand",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "24bf0a160999c06b2261d15aeee675520628e1e1",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6124"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6122"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6160": {
+      "id": "VariableID:27:6160",
+      "name": "Messaging/Success",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "e654841e22123b0480875eca008456e74e09b07f",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6048"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6067"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6161": {
+      "id": "VariableID:27:6161",
+      "name": "Components/Button/Primary - Resting",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "449251916b06588cd7c998246c0091f15b8086bd",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6124"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6122"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6162": {
+      "id": "VariableID:27:6162",
+      "name": "Messaging/Error",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "38d75ddfb74c18437fb7952504ba56a148f77e5e",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6096"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6094"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6163": {
+      "id": "VariableID:27:6163",
+      "name": "Messaging/Warning",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "9b5364796c765f6ba94deb6ce579e40d4e705ce2",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6089"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6087"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6164": {
+      "id": "VariableID:27:6164",
+      "name": "Messaging/Information",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "a5e8ff4ac92531bed69e6c5cd68809c5debc4a6d",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6083"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6080"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6165": {
+      "id": "VariableID:27:6165",
+      "name": "Messaging/Neutral",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "5fe0d271265af7eaacee700e6d2afc2364e7e9a0",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6110"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6108"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6166": {
+      "id": "VariableID:27:6166",
+      "name": "Surface/Minimal",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "e746e7d851e45f5d2fcb5afb388ac278f78a7d6e",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6047"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78605"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6167": {
+      "id": "VariableID:27:6167",
+      "name": "Surface/Brand",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "bb1ef116dc6e2bdbc0e1ed5841d2f6c6f1bcc1a3",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6120"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:530:78600"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6170": {
+      "id": "VariableID:27:6170",
+      "name": "Border/Minimal",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "b088fb9e2e4aa1e0520d58a0665b0368351ec146",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6047"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78605"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6171": {
+      "id": "VariableID:27:6171",
+      "name": "Border/Neutral",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "01f774e74cd23f570b0eb2645c06165525591beb",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6111"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6109"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6503": {
+      "id": "VariableID:27:6503",
+      "name": "Color/Dark Green/100",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "779b7a93c41702bc1735b7c461eb040b25b5f2c8",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9254902005195618,
+          "g": 0.9764705896377563,
+          "b": 0.9686274528503418,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6504": {
+      "id": "VariableID:27:6504",
+      "name": "Color/Dark Green/200",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "b63baabf13b26257d0907864ec623cf33d0a0ccd",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.6705882549285889,
+          "g": 0.9254902005195618,
+          "b": 0.8196078538894653,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6505": {
+      "id": "VariableID:27:6505",
+      "name": "Color/Dark Green/300",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "e5cdd7197a7bc30015d1d93742eb53e6d081187e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.47843137383461,
+          "g": 0.8823529481887817,
+          "b": 0.7411764860153198,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6506": {
+      "id": "VariableID:27:6506",
+      "name": "Color/Dark Green/400",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "2c8ebb8408987ae88f8522d90b80800bef412969",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.15294118225574493,
+          "g": 0.8196078538894653,
+          "b": 0.6470588445663452,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6507": {
+      "id": "VariableID:27:6507",
+      "name": "Color/Dark Green/500",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "9cf475ef1a22b15a808e5d677a6aadfb25bbb406",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.2549019753932953,
+          "g": 0.5843137502670288,
+          "b": 0.4470588266849518,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6508": {
+      "id": "VariableID:27:6508",
+      "name": "Color/Dark Green/600",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "4476eb8465006770d7a5756aff05515873a14f3d",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.20392157137393951,
+          "g": 0.46666666865348816,
+          "b": 0.35686275362968445,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6509": {
+      "id": "VariableID:27:6509",
+      "name": "Color/Dark Green/700",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "65d1955cd4c8a8dab76a24daff4493bb1a2abf59",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.18039216101169586,
+          "g": 0.40784314274787903,
+          "b": 0.3137255012989044,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6510": {
+      "id": "VariableID:27:6510",
+      "name": "Icon/Primary",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "dc8a8d0c85bdb1c76000438a8795d8ed8b119fb9",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6039"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78613"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6511": {
+      "id": "VariableID:27:6511",
+      "name": "Surface/Brand-heavy-contrast",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "fb6a8e182cb60f5e033b2fbc5dc7074583f24c65",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6124"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6122"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6512": {
+      "id": "VariableID:27:6512",
+      "name": "Surface/Heavy-Contrast",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "c57d81e5ec98fe912efb764542ffaedbedcaa053",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6039"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78613"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6513": {
+      "id": "VariableID:27:6513",
+      "name": "Surface/Seconday",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "3820d4c52fc1829848a6454f2f5b19c1e0516229",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6106"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:530:78597"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6514": {
+      "id": "VariableID:27:6514",
+      "name": "Surface/Contrast",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "f8b4d5c09c9391881de99f31719336d56e2627ca",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6107"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:530:78596"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6517": {
+      "id": "VariableID:27:6517",
+      "name": "Surface/Invert",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d4934f5969bedc5b1ea73e02862b942de0fcf76d",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6036"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78614"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6518": {
+      "id": "VariableID:27:6518",
+      "name": "Surface/Positive",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "a6c57505ece2cbecddd2c27d0a6e5a21d92671d4",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6034"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6034"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6519": {
+      "id": "VariableID:27:6519",
+      "name": "Surface/Negative",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "4a8d30f1aac11a6b4b12283d00d23938ccdb8209",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6117"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6117"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6521": {
+      "id": "VariableID:27:6521",
+      "name": "Messaging/Success - Contrast",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "85a5a4c2024551eaa8b0f75f4e23fb2fd5f310f5",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6069"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:528:78585"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6522": {
+      "id": "VariableID:27:6522",
+      "name": "Messaging/Error - Contrast",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "8f18239741d28f0411b4f69248eb12d85dcbfcb9",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6092"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:528:78576"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6523": {
+      "id": "VariableID:27:6523",
+      "name": "Messaging/Warning - Contrast",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "edf908eb02e273628a03f7840eac3ca968e3f07b",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6085"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:528:78579"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6524": {
+      "id": "VariableID:27:6524",
+      "name": "Messaging/Information - Contrast",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "424be48c0f4609a824eddc612021a991b05c9f92",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6078"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:529:78594"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:27:6525": {
+      "id": "VariableID:27:6525",
+      "name": "Messaging/Neutral - Contrast",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d9c937c9e9af5ec47d5434bc047da66f1268e24b",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6106"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:530:78596"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:32:6526": {
+      "id": "VariableID:32:6526",
+      "name": "Icon/Invert",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "15dc66b63e767ce139615c95d464335d2712549d",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6037"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78604"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:32:6651": {
+      "id": "VariableID:32:6651",
+      "name": "Text/Link",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "113c5b4960037755550ccb130bdf5ae0956c6d5f",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6082"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6080"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:32:6652": {
+      "id": "VariableID:32:6652",
+      "name": "Components/Button/Primary - Hover",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "cab8e32ce3eee5d94a8dc64bfb2c6f384532fe98",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6123"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6123"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:32:6653": {
+      "id": "VariableID:32:6653",
+      "name": "Components/Button/Primary - Click",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "2c89ba7e5e8b44d8b71cbab940c23534ee34f51c",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6126"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6126"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:32:6655": {
+      "id": "VariableID:32:6655",
+      "name": "Components/Button/Secondary -Border",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "9ebb08e552200013f919c418d1c6b535f32a7bb5",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6125"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6125"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:32:6656": {
+      "id": "VariableID:32:6656",
+      "name": "Components/Button/Secondary - Fill - Hover",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "5eab7946be42ef534fd3e3f2c09bfe9f87790bd2",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6047"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78605"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:32:6657": {
+      "id": "VariableID:32:6657",
+      "name": "Components/Button/Secondary - Fill - Click",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "7f7ae3d37a7985b8b9bc777b789f044a6bac67f3",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6046"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78606"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:32:6658": {
+      "id": "VariableID:32:6658",
+      "name": "Components/Button/Secondary - Fill - Focus",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "b7509ed18af04786a619dc6379bc1ddf5063741d",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6046"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78606"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:32:6659": {
+      "id": "VariableID:32:6659",
+      "name": "Components/Button/Danger",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "10f7d41519c8bec39bd340af1770a00536e46b11",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6096"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6094"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:32:6660": {
+      "id": "VariableID:32:6660",
+      "name": "Components/Button/Danger - Hover",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "dee133098010771360d5b46070470058bf5d2be7",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6095"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6095"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:32:6661": {
+      "id": "VariableID:32:6661",
+      "name": "Components/Button/Danger - Click",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d292c74fd3338f6417da2e283993e209315471d0",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6097"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6097"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:32:6662": {
+      "id": "VariableID:32:6662",
+      "name": "Components/Button/Danger - Focus",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "a3157c95d71a13cea39d805d5928279ec899f0be",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6097"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6097"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:32:8923": {
+      "id": "VariableID:32:8923",
+      "name": "Components/Button/Secondary -Fill - Default",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "13a02d768183d4c25fa36ff73f8dc9b2dc3169b9",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6037"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78604"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:50:16213": {
+      "id": "VariableID:50:16213",
+      "name": "Components/Button/Subtle - Fill - Focus",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "b995bca348fdcdfdcb1f18a5c1302ac18d1a4595",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6046"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78606"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:50:16214": {
+      "id": "VariableID:50:16214",
+      "name": "Components/Button/Subtle - Fill - Hover",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "b89f1ca51bc52c457a85f0f9193440a9d0ff2cbd",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6047"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78605"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:50:16215": {
+      "id": "VariableID:50:16215",
+      "name": "Components/Button/Subtle - Fill - Click",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "3500884176251b604a921d29e0950d4a48c58594",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6046"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78606"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:128:43765": {
+      "id": "VariableID:128:43765",
+      "name": "Icon/Secondary",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "28108ac37992440f63cbe45d390cfad2ebd608a3",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6040"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78611"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54209": {
+      "id": "VariableID:523:54209",
+      "name": "Typeface/Family/Header",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "6a1c3a62d64112df9d3a5a7a5d5f7492fd1565d4",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "STRING",
+      "valuesByMode": {
+        "21:0": "IBM Plex Sans"
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54213": {
+      "id": "VariableID:523:54213",
+      "name": "Typeface/Family/Body",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "7bcfe4bffc93a6fa5771319c9d93c404520449b8",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "STRING",
+      "valuesByMode": {
+        "21:0": "IBM Plex Sans"
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54214": {
+      "id": "VariableID:523:54214",
+      "name": "Typeface/Family/Label",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d19c4611f5b39ef66ea6394ecfaa2336799e4df6",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "STRING",
+      "valuesByMode": {
+        "21:0": "IBM Plex Sans "
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54215": {
+      "id": "VariableID:523:54215",
+      "name": "Typeface/Family/Helper Text",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d29126f0ca68b76ce9be70ee030d24d60cf27502",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "STRING",
+      "valuesByMode": {
+        "21:0": "IBM Plex Sans "
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54216": {
+      "id": "VariableID:523:54216",
+      "name": "Typeface/Family/Link",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "00ca09e239eeb6b32db9df26725d216273a8c91a",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "STRING",
+      "valuesByMode": {
+        "21:0": "IBM Plex Sans "
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54217": {
+      "id": "VariableID:523:54217",
+      "name": "Typeface/Weight/Regular",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "7f70d3e19f1626727f312c0217fc5da56d8d728b",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "STRING",
+      "valuesByMode": {
+        "21:0": "Regular"
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54218": {
+      "id": "VariableID:523:54218",
+      "name": "Typeface/Weight/Medium",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "f9787d21f0b91764d745d1a8a1ea8b0fc66fd0cc",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "STRING",
+      "valuesByMode": {
+        "21:0": "Medium"
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54219": {
+      "id": "VariableID:523:54219",
+      "name": "Typeface/Weight/Semibold",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "e124a87912671c75fb292acb3483fd5379e6907e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "STRING",
+      "valuesByMode": {
+        "21:0": "Semibold"
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54220": {
+      "id": "VariableID:523:54220",
+      "name": "Typeface/Weight/Bold",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "a9b04cad866653777bbcfb29a3253fe7120f86f5",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "STRING",
+      "valuesByMode": {
+        "21:0": "Bold"
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54221": {
+      "id": "VariableID:523:54221",
+      "name": "Typeface/Size/xsm",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "4f70b0dc0278e693b8993f4cf14050218c25638b",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 9
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54222": {
+      "id": "VariableID:523:54222",
+      "name": "Typeface/Size/sm",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "0020ef750f329eab1ca290473c06bd77370dd5f4",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 11
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54223": {
+      "id": "VariableID:523:54223",
+      "name": "Typeface/Size/md",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "f7e5c05d65fbbfdfe60b5e4c9ccaf856d31a67ed",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 12
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54224": {
+      "id": "VariableID:523:54224",
+      "name": "Typeface/Size/lg",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "1c3696f5a91c8532fae98c0b6c805fcf0d17bc17",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 13
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54226": {
+      "id": "VariableID:523:54226",
+      "name": "Typeface/Size/xl",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "5c369463763e61fad2c7d696226bc385b0c5ffc5",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 16
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54227": {
+      "id": "VariableID:523:54227",
+      "name": "Typeface/Size/2xl",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "501d711a1a34a540d2732d6b5ca102f016f40344",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 18
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54228": {
+      "id": "VariableID:523:54228",
+      "name": "Typeface/Size/3xl",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "bfc4ec848f2d56c487d6ec407293608f88645a64",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 20
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:54229": {
+      "id": "VariableID:523:54229",
+      "name": "Typeface/Size/4xl",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "3649f30e8f39dd685e08adbfc718701e840b0b05",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 24
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:78440": {
+      "id": "VariableID:523:78440",
+      "name": "Typeface/Family/Annotation",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "2b5cbe1c1c7a33fc98dac93c09f8d40ae6eb9905",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "STRING",
+      "valuesByMode": {
+        "21:0": "Averia Libre"
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:78441": {
+      "id": "VariableID:523:78441",
+      "name": "Typeface/Size/4xl 2",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "fe9327a3d7286165321cccbd36f802a681c9bba9",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "21:0": 36
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:523:78442": {
+      "id": "VariableID:523:78442",
+      "name": "Typeface/Weight/Italic",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "59ebf22fa26ef4f6ea515dea0776869733c7dd0e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "STRING",
+      "valuesByMode": {
+        "21:0": "Italic"
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78559": {
+      "id": "VariableID:528:78559",
+      "name": "Color/Teal/0",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "71b7c266c1237f55503ecf4630ff991885fa76c0",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.843137264251709,
+          "g": 0.9647058844566345,
+          "b": 0.9647058844566345,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78560": {
+      "id": "VariableID:528:78560",
+      "name": "Color/Teal/100",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "f36c643c8edd7c426215a3295a8969ce84aeb588",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.7921568751335144,
+          "g": 0.9529411792755127,
+          "b": 0.9529411792755127,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78561": {
+      "id": "VariableID:528:78561",
+      "name": "Color/Teal/200",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "5b27836f2436f24238fc9ce660fc4d16d1d30b75",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.7411764860153198,
+          "g": 0.9411764740943909,
+          "b": 0.9411764740943909,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78562": {
+      "id": "VariableID:528:78562",
+      "name": "Color/Teal/300",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "621b833d7c5410b33e1c8cc4a7e0dadb0b121be6",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.6352941393852234,
+          "g": 0.9176470637321472,
+          "b": 0.9176470637321472,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78563": {
+      "id": "VariableID:528:78563",
+      "name": "Color/Teal/400",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "bb8c2afdd732fd13e2b417c7c3dc6c4536bb6002",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.5843137502670288,
+          "g": 0.9058823585510254,
+          "b": 0.9058823585510254,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78564": {
+      "id": "VariableID:528:78564",
+      "name": "Color/Teal/500",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "3455c1e4dd9f86e9dae7c3f959d4b0e12258dabd",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.47843137383461,
+          "g": 0.8823529481887817,
+          "b": 0.8823529481887817,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78565": {
+      "id": "VariableID:528:78565",
+      "name": "Color/Teal/600",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "7415b384ee9d4b834ac44fb731ade9c93e541dca",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.4313725531101227,
+          "g": 0.7960784435272217,
+          "b": 0.7960784435272217,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78566": {
+      "id": "VariableID:528:78566",
+      "name": "Color/Teal/700",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d66d797d81e0aede64dd9cdc046e275b5e00d615",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.3333333432674408,
+          "g": 0.6196078658103943,
+          "b": 0.6196078658103943,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78567": {
+      "id": "VariableID:528:78567",
+      "name": "Color/Teal/800",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "3583e3272c310d9919b620ae74e317dc20807f18",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.2862745225429535,
+          "g": 0.529411792755127,
+          "b": 0.529411792755127,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78568": {
+      "id": "VariableID:528:78568",
+      "name": "Color/Teal/900",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "6a2a2e5b8357433e50dbc42ab4b024889ca44b7d",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.239215686917305,
+          "g": 0.4431372582912445,
+          "b": 0.4431372582912445,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78569": {
+      "id": "VariableID:528:78569",
+      "name": "Color/Teal/1000",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "53ea7ae17cab6f9f96f621a0ba946758b8e4733b",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.1921568661928177,
+          "g": 0.3529411852359772,
+          "b": 0.3529411852359772,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78571": {
+      "id": "VariableID:528:78571",
+      "name": "Color/Red/800",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "e3ddf7094cefd515cefe2836bda21585294f865d",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.658823549747467,
+          "g": 0.1882352977991104,
+          "b": 0.15294118225574493,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78572": {
+      "id": "VariableID:528:78572",
+      "name": "Color/Red/900",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "4a4f1ff015d44f26298e29ce42ac3de2eddc3359",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.5647059082984924,
+          "g": 0.16078431904315948,
+          "b": 0.13333334028720856,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78573": {
+      "id": "VariableID:528:78573",
+      "name": "Color/Red/1000",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "661a21101333a5c0b3fb25b5cc53547a13083efb",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.47058823704719543,
+          "g": 0.13333334028720856,
+          "b": 0.10980392247438431,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78574": {
+      "id": "VariableID:528:78574",
+      "name": "Color/Pink/800",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "9f29e234f4e16da4c02f99761a7dd927c6b732eb",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.5607843399047852,
+          "g": 0,
+          "b": 0.27843138575553894,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78575": {
+      "id": "VariableID:528:78575",
+      "name": "Color/Pink/900",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "2d711782ad320d5b7de41fa0c637ae29604f21a0",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.47843137383461,
+          "g": 0,
+          "b": 0.239215686917305,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78576": {
+      "id": "VariableID:528:78576",
+      "name": "Color/Pink/1000",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "91e7143de06d203f3aefea8361ce951cbaa7ce8d",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.4000000059604645,
+          "g": 0,
+          "b": 0.20000000298023224,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78577": {
+      "id": "VariableID:528:78577",
+      "name": "Color/Orange/800",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "be1db5eb65fc088b2118ec443a67ce3e7270909e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.5803921818733215,
+          "g": 0.32156863808631897,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78578": {
+      "id": "VariableID:528:78578",
+      "name": "Color/Orange/900",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "1e01ddbbed36b9b209342ee59019c8fc861a9815",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.49803921580314636,
+          "g": 0.27450981736183167,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78579": {
+      "id": "VariableID:528:78579",
+      "name": "Color/Orange/1000",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "bcc1099de0c6ffb5e8947885ed123c027c9d7c1e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.4156862795352936,
+          "g": 0.23137255012989044,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78580": {
+      "id": "VariableID:528:78580",
+      "name": "Color/Yellow/800",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "12a4edc1fd31996e7c0d51f4cd83a7d2b3f62ebe",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.6823529601097107,
+          "g": 0.6823529601097107,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78581": {
+      "id": "VariableID:528:78581",
+      "name": "Color/Yellow/900",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "b64f5fc1f6f09064f83ab359f2c0d2f03a0bd2c5",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.5843137502670288,
+          "g": 0.5843137502670288,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78582": {
+      "id": "VariableID:528:78582",
+      "name": "Color/Yellow/1000",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "5b0ea2d4c211a415f1d361f1bf737e8152a96c40",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.4901960790157318,
+          "g": 0.4901960790157318,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78583": {
+      "id": "VariableID:528:78583",
+      "name": "Color/Green/800",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "ed79cd4ec46567f00aa5cf82ce0cbb2bf6ace934",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.2078431397676468,
+          "g": 0.49803921580314636,
+          "b": 0.18431372940540314,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78584": {
+      "id": "VariableID:528:78584",
+      "name": "Color/Green/900",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "24fe798f79b30fe989f986d4a0734f13cca3b10a",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.1764705926179886,
+          "g": 0.4274509847164154,
+          "b": 0.1568627506494522,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78585": {
+      "id": "VariableID:528:78585",
+      "name": "Color/Green/1000",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "c937131d48bfccf7a9ff7bdd6524609f24dee897",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.11764705926179886,
+          "g": 0.2862745225429535,
+          "b": 0.10588235408067703,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78586": {
+      "id": "VariableID:528:78586",
+      "name": "Color/Dark Green/800",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "6442f201a814ca35c72a5b865826409ca4a19457",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.15294118225574493,
+          "g": 0.3490196168422699,
+          "b": 0.2666666805744171,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78587": {
+      "id": "VariableID:528:78587",
+      "name": "Color/Dark Green/900",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "0f31c648957f40f51411a5dffd6990e6a67e6c80",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.12941177189350128,
+          "g": 0.29411765933036804,
+          "b": 0.2235294133424759,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:528:78588": {
+      "id": "VariableID:528:78588",
+      "name": "Color/Dark Green/1000",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "84c021ba676707130cafeae9619bfef652e97b2d",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.10196078568696976,
+          "g": 0.23529411852359772,
+          "b": 0.18039216101169586,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:529:78589": {
+      "id": "VariableID:529:78589",
+      "name": "Color/Light Blue/800",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "81ca9a023cfcc0c4fc35450158c3a6ac24241573",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.0313725508749485,
+          "g": 0.45098039507865906,
+          "b": 0.6470588445663452,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:529:78590": {
+      "id": "VariableID:529:78590",
+      "name": "Color/Light Blue/900",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "50e242759003239a5d38c00ab8854f8e5e51a1b6",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.027450980618596077,
+          "g": 0.38823530077934265,
+          "b": 0.5568627715110779,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:529:78591": {
+      "id": "VariableID:529:78591",
+      "name": "Color/Light Blue/1000",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "e971f8cc6db50520399127007d8a79cf5c62e93e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.0235294122248888,
+          "g": 0.32549020648002625,
+          "b": 0.4627451002597809,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:529:78592": {
+      "id": "VariableID:529:78592",
+      "name": "Color/Blue/800",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "bd6f3b5881204b59e5e32a6b4d58c236ace24358",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.20392157137393951,
+          "g": 0.3960784375667572,
+          "b": 0.6196078658103943,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:529:78593": {
+      "id": "VariableID:529:78593",
+      "name": "Color/Blue/900",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "6fb604b73324292f6c415478d35dc1331cc5f0b0",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.1725490242242813,
+          "g": 0.33725491166114807,
+          "b": 0.5333333611488342,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:529:78594": {
+      "id": "VariableID:529:78594",
+      "name": "Color/Blue/1000",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "fbbf2e1ddf50ded8fc68fda8f02d1b301aea8ef5",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.14509804546833038,
+          "g": 0.2823529541492462,
+          "b": 0.4431372582912445,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:530:78595": {
+      "id": "VariableID:530:78595",
+      "name": "Color/Blue Grey/800",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "ff5cf670103c85bdac9fb77869d1d25b4a3286bf",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.2823529541492462,
+          "g": 0.3490196168422699,
+          "b": 0.40784314274787903,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:530:78596": {
+      "id": "VariableID:530:78596",
+      "name": "Color/Blue Grey/900",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "12966a5a6bbbeb2f47431cee3c236707b0c86686",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.24313725531101227,
+          "g": 0.2980392277240753,
+          "b": 0.3490196168422699,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:530:78597": {
+      "id": "VariableID:530:78597",
+      "name": "Color/Blue Grey/1000",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "1772cfa5332f391cd0b0982aeb703f48de3b0b91",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.20392157137393951,
+          "g": 0.250980406999588,
+          "b": 0.29019609093666077,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:530:78598": {
+      "id": "VariableID:530:78598",
+      "name": "Color/Purple/800",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "9c043483dba93d8f34b1990d64ab2473ed829b4a",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.43529412150382996,
+          "g": 0.32549020648002625,
+          "b": 0.6509804129600525,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:530:78599": {
+      "id": "VariableID:530:78599",
+      "name": "Color/Purple/900",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "cdfa6f399ceee010a5bd4e96780a2fcf913a563e",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.37254902720451355,
+          "g": 0.27843138575553894,
+          "b": 0.5568627715110779,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:530:78600": {
+      "id": "VariableID:530:78600",
+      "name": "Color/Purple/1000",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "8e4647baa57bae4c73b23ba395b90ed78bcadbeb",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.30980393290519714,
+          "g": 0.23529411852359772,
+          "b": 0.46666666865348816,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:531:78604": {
+      "id": "VariableID:531:78604",
+      "name": "Color/Neutral Dark/0",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "673fa6b8dea4fabe777cd286602d938d2f485c9a",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.062745101749897,
+          "g": 0.062745101749897,
+          "b": 0.062745101749897,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:531:78605": {
+      "id": "VariableID:531:78605",
+      "name": "Color/Neutral Dark/100",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "75111f02cde18f4f53bfe7c61bf21b497a21aec7",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.16078431904315948,
+          "g": 0.16078431904315948,
+          "b": 0.16078431904315948,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:531:78606": {
+      "id": "VariableID:531:78606",
+      "name": "Color/Neutral Dark/200",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "3c246e74fe5c7e80393b24cebae4f500dd3d7e25",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.24313725531101227,
+          "g": 0.24313725531101227,
+          "b": 0.24313725531101227,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:531:78607": {
+      "id": "VariableID:531:78607",
+      "name": "Color/Neutral Dark/300",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "c5fe60c29b7cc4042f0327d4e56fc81474797767",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.3294117748737335,
+          "g": 0.3294117748737335,
+          "b": 0.3294117748737335,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:531:78608": {
+      "id": "VariableID:531:78608",
+      "name": "Color/Neutral Dark/400",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "45f5abf4b674d44b7ec43e7591f7a6cf7858740c",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.4117647111415863,
+          "g": 0.4117647111415863,
+          "b": 0.4117647111415863,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:531:78609": {
+      "id": "VariableID:531:78609",
+      "name": "Color/Neutral Dark/500",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "20a95f49853e2aeeb7e2d44e6be2666f0def5f02",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.49803921580314636,
+          "g": 0.49803921580314636,
+          "b": 0.49803921580314636,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:531:78610": {
+      "id": "VariableID:531:78610",
+      "name": "Color/Neutral Dark/600",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "6f3c5b61969e3d17685eb0d1a71cc1b8097091a1",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.5803921818733215,
+          "g": 0.5803921818733215,
+          "b": 0.5803921818733215,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:531:78611": {
+      "id": "VariableID:531:78611",
+      "name": "Color/Neutral Dark/700",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "ccf518d0a7ea1bf1316ddef272966ef6b9898b3a",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.6627451181411743,
+          "g": 0.6627451181411743,
+          "b": 0.6627451181411743,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:531:78612": {
+      "id": "VariableID:531:78612",
+      "name": "Color/Neutral Dark/800",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "debdefbb3d50558a068053318f9de1bd2f6c49cc",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.7490196228027344,
+          "g": 0.7490196228027344,
+          "b": 0.7490196228027344,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:531:78613": {
+      "id": "VariableID:531:78613",
+      "name": "Color/Neutral Dark/900",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "cbb4dc63217e4f6e387043ed6bc58922d42da404",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.8313725590705872,
+          "g": 0.8313725590705872,
+          "b": 0.8313725590705872,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:531:78614": {
+      "id": "VariableID:531:78614",
+      "name": "Color/Neutral Dark/1000",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d91eb1d45742c9b20c5b5102c9932f8670270ce2",
+      "variableCollectionId": "VariableCollectionId:21:6033",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:0": {
+          "r": 0.9176470637321472,
+          "g": 0.9176470637321472,
+          "b": 0.9176470637321472,
+          "a": 1
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:553:140156": {
+      "id": "VariableID:553:140156",
+      "name": "Components/Button/Primary - Focus",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "b78e30982229a7cab3089d2365a8138def587dd5",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6126"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6126"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:564:140242": {
+      "id": "VariableID:564:140242",
+      "name": "Icon/Brand",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "74bfcafcfe82ba0d32f05ae917ffa87802f719ff",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6124"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6124"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:564:140247": {
+      "id": "VariableID:564:140247",
+      "name": "Icon/Link",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "c0c8e37c657a221dfc63f73a059d3da0c77d949b",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6082"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6080"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:564:140250": {
+      "id": "VariableID:564:140250",
+      "name": "Icon/Subtle",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "1ea78f6c3515b2cf79a5a91ea625a6e5acec6338",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6044"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78608"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:567:141695": {
+      "id": "VariableID:567:141695",
+      "name": "Components/Checkbox/Selected",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "c3cc8c78cefe7c847ec26974cb879d01fe94c6d6",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6110"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6108"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:570:141807": {
+      "id": "VariableID:570:141807",
+      "name": "Components/Checkbox/Border Unselected",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "3eba7c4b5218bc5b080195610b1d7eca866610e6",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6110"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6108"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:570:141808": {
+      "id": "VariableID:570:141808",
+      "name": "Components/Checkbox/Fill Neutral",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "8a73a7ad87be93dfeeb70cfed2b276ecf83b084a",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6037"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78605"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:570:141809": {
+      "id": "VariableID:570:141809",
+      "name": "Components/Checkbox/Border Error",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "e69e17961876ced92bb6995bc695deacda6bb2bd",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6096"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6094"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:572:141822": {
+      "id": "VariableID:572:141822",
+      "name": "Components/Date Picker/Resting",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "96c1e80934b632a2bb43923b9084bcdcb8a211dd",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6154"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6154"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:572:141823": {
+      "id": "VariableID:572:141823",
+      "name": "Components/Date Picker/Hover",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "c2686598eba54d3964db2a3a5b1720c68efb7241",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6106"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6166"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:572:141824": {
+      "id": "VariableID:572:141824",
+      "name": "Components/Date Picker/Click",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d77ce5cc80fbc210bba14ae88fa44e0f86c2f956",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6514"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6514"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:572:141825": {
+      "id": "VariableID:572:141825",
+      "name": "Components/Date Picker/Selected",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "84da2a45c413effd22a038b6f4f433cb65388569",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6111"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6108"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:579:75748": {
+      "id": "VariableID:579:75748",
+      "name": "Components/Fields/Resting",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "36110983189367a07e9d64c9ca2843beb1e87d47",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6171"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6171"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:579:75749": {
+      "id": "VariableID:579:75749",
+      "name": "Components/Fields/Hover",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "ab7ed146ef879911e77296dadbb3c5a9870e71d0",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:579:75758"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:579:75758"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:579:75750": {
+      "id": "VariableID:579:75750",
+      "name": "Components/Fields/Focus",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "b938c8f473ba2e09bba599f6ef9dd607b298b96d",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:579:75757"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:579:75757"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:579:75754": {
+      "id": "VariableID:579:75754",
+      "name": "Components/Fields/Non-Editable",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "0fe9474b39002a7efcefae528d008b4dbbd5b3a4",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6044"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78607"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:579:75756": {
+      "id": "VariableID:579:75756",
+      "name": "Components/Fields/Fill",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "24026f61e0d483ff72fb13e32d59bce63497ca1a",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6154"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6154"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:579:75757": {
+      "id": "VariableID:579:75757",
+      "name": "Border/Brand",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "3ad5e00a3819bf6eda946b082b5391f3e23ac61c",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6124"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6122"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:579:75758": {
+      "id": "VariableID:579:75758",
+      "name": "Border/Contrast",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "b8aa6f277c738e400a189d3bddff83fbefe4fcf5",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6039"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78613"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:584:104265": {
+      "id": "VariableID:584:104265",
+      "name": "Components/Action Menu/Resting",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d23abb05dbdfc3160142c7af03d489259d65ce55",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6037"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78605"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:584:104266": {
+      "id": "VariableID:584:104266",
+      "name": "Components/Action Menu/Hover",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "979494e251745dc9be4275c1eeb4f83e03638056",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6106"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:530:78597"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:584:104269": {
+      "id": "VariableID:584:104269",
+      "name": "Components/Action Menu/Divider",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d14e07e8a0e47eb0fc2c371d599752562eb42222",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6046"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78606"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:584:104707": {
+      "id": "VariableID:584:104707",
+      "name": "Components/Radio Button/Selected",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "ef50d94b62b34fb7fdd5aa158391d737ab9f7455",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6110"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6108"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:584:104708": {
+      "id": "VariableID:584:104708",
+      "name": "Components/Radio Button/Border Unselected",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "0b3e8de7107ceb0de5c3c987537e775fb3b499ee",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6110"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6108"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:584:104709": {
+      "id": "VariableID:584:104709",
+      "name": "Components/Radio Button/Fill Neutral",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "f048c3951b17c8f8db271212abc326c12c633605",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6037"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78605"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:584:104710": {
+      "id": "VariableID:584:104710",
+      "name": "Components/Radio Button/Border Error",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "2c871c19afe4f8963a67723b8534a760f4028ab8",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6096"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6094"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:589:9225": {
+      "id": "VariableID:589:9225",
+      "name": "Shadow/Shadow",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "c383a41bfeb2771b34454c4986b1418b19421cf3",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "r": 0.0117647061124444,
+          "g": 0.0470588244497776,
+          "b": 0.07450980693101883,
+          "a": 0.10000000149011612
+        },
+        "423:0": {
+          "r": 0.8352941274642944,
+          "g": 0.8235294222831726,
+          "b": 0.9137254953384399,
+          "a": 0.10000000149011612
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:593:9233": {
+      "id": "VariableID:593:9233",
+      "name": "Soft/X",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "dafffb631b605232ebc8a449aa57f1fc60183fc9",
+      "variableCollectionId": "VariableCollectionId:593:9232",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "593:0": 0
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:593:9234": {
+      "id": "VariableID:593:9234",
+      "name": "Soft/Y",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "a22b206871dd68fb8e5d18cafb25818293641a94",
+      "variableCollectionId": "VariableCollectionId:593:9232",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "593:0": 1
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:593:9235": {
+      "id": "VariableID:593:9235",
+      "name": "Hard/Blur Hard",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "3cbec5cb26e878aae81c30c0bfb28b46e2ca1c4d",
+      "variableCollectionId": "VariableCollectionId:593:9232",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "593:0": 2
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:593:9236": {
+      "id": "VariableID:593:9236",
+      "name": "Soft/Blur Soft",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "7e0a63bf97c008c851216a94f47beb7f718e3c3f",
+      "variableCollectionId": "VariableCollectionId:593:9232",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "593:0": 8
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:593:9239": {
+      "id": "VariableID:593:9239",
+      "name": "Hard/X",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d0f9df4017165afa4e2d0f8250e574b562baa56f",
+      "variableCollectionId": "VariableCollectionId:593:9232",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "593:0": 0
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:593:9240": {
+      "id": "VariableID:593:9240",
+      "name": "Hard/Y",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "d96443c8cd83ee31bd2d1a9731a21b7409e0c430",
+      "variableCollectionId": "VariableCollectionId:593:9232",
+      "resolvedType": "FLOAT",
+      "valuesByMode": {
+        "593:0": 1
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:599:106607": {
+      "id": "VariableID:599:106607",
+      "name": "Components/Left Nav/Selected",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "601712344bc4a18175a57a1f99d618de722d1534",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6122"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:27:6122"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:599:106608": {
+      "id": "VariableID:599:106608",
+      "name": "Components/Left Nav/Unselected",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "754c665f193bfd01ac496016039f0b2c57ddc3d4",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6037"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6037"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:599:106609": {
+      "id": "VariableID:599:106609",
+      "name": "Components/Left Nav/Fill Unselected",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "85ecccc86319ef0d91b88115394a3d84639d658f",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78604"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78604"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:599:106611": {
+      "id": "VariableID:599:106611",
+      "name": "Components/Left Nav/Fill Selected",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "2eacc5e9c8fd4c757fcbf4e40dbe57b7dcf439cf",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78605"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:531:78607"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    },
+    "VariableID:599:106612": {
+      "id": "VariableID:599:106612",
+      "name": "Components/Left Nav/Fill Enviornment",
+      "description": "",
+      "hiddenFromPublishing": false,
+      "remote": false,
+      "key": "27e7a2ed7c5af1e8cae79291388b658698607bd6",
+      "variableCollectionId": "VariableCollectionId:21:6035",
+      "resolvedType": "COLOR",
+      "valuesByMode": {
+        "21:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6087"
+        },
+        "423:0": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21:6087"
+        }
+      },
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "codeSyntax": {}
+    }
+  }
+}

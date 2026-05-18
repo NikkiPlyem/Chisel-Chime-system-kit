@@ -1,0 +1,3710 @@
+{
+  "semantic": {
+    "light": {
+      "surface-primary": {
+        "name": "Surface/Primary",
+        "figmaId": "VariableID:27:6154",
+        "type": "color",
+        "css": "#ffffff",
+        "rgba": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "surface-minimal": {
+        "name": "Surface/Minimal",
+        "figmaId": "VariableID:27:6166",
+        "type": "color",
+        "css": "#f9f9f9",
+        "rgba": {
+          "r": 0.9764705896377563,
+          "g": 0.9764705896377563,
+          "b": 0.9764705896377563,
+          "a": 1
+        }
+      },
+      "surface-seconday": {
+        "name": "Surface/Seconday",
+        "figmaId": "VariableID:27:6513",
+        "type": "color",
+        "css": "#ebf2f8",
+        "rgba": {
+          "r": 0.9215686321258545,
+          "g": 0.9490196108818054,
+          "b": 0.9725490212440491,
+          "a": 1
+        }
+      },
+      "surface-contrast": {
+        "name": "Surface/Contrast",
+        "figmaId": "VariableID:27:6514",
+        "type": "color",
+        "css": "#a4b2bf",
+        "rgba": {
+          "r": 0.6431372761726379,
+          "g": 0.6980392336845398,
+          "b": 0.7490196228027344,
+          "a": 1
+        }
+      },
+      "surface-heavy-contrast": {
+        "name": "Surface/Heavy-Contrast",
+        "figmaId": "VariableID:27:6512",
+        "type": "color",
+        "css": "#222222",
+        "rgba": {
+          "r": 0.13333334028720856,
+          "g": 0.13333334028720856,
+          "b": 0.13333334028720856,
+          "a": 1
+        }
+      },
+      "surface-invert": {
+        "name": "Surface/Invert",
+        "figmaId": "VariableID:27:6517",
+        "type": "color",
+        "css": "#111111",
+        "rgba": {
+          "r": 0.06666667014360428,
+          "g": 0.06666667014360428,
+          "b": 0.06666667014360428,
+          "a": 1
+        }
+      },
+      "surface-brand": {
+        "name": "Surface/Brand",
+        "figmaId": "VariableID:27:6167",
+        "type": "color",
+        "css": "#f4ebff",
+        "rgba": {
+          "r": 0.95686274766922,
+          "g": 0.9215686321258545,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "surface-brand-heavy-contrast": {
+        "name": "Surface/Brand-heavy-contrast",
+        "figmaId": "VariableID:27:6511",
+        "type": "color",
+        "css": "#9e77ed",
+        "rgba": {
+          "r": 0.6196078658103943,
+          "g": 0.46666666865348816,
+          "b": 0.929411768913269,
+          "a": 1
+        }
+      },
+      "surface-positive": {
+        "name": "Surface/Positive",
+        "figmaId": "VariableID:27:6518",
+        "type": "color",
+        "css": "#4bb643",
+        "rgba": {
+          "r": 0.29411765933036804,
+          "g": 0.7137255072593689,
+          "b": 0.26274511218070984,
+          "a": 1
+        }
+      },
+      "surface-negative": {
+        "name": "Surface/Negative",
+        "figmaId": "VariableID:27:6519",
+        "type": "color",
+        "css": "#f04438",
+        "rgba": {
+          "r": 0.9411764740943909,
+          "g": 0.2666666805744171,
+          "b": 0.21960784494876862,
+          "a": 1
+        }
+      },
+      "text-primary": {
+        "name": "Text/Primary",
+        "figmaId": "VariableID:27:6155",
+        "type": "color",
+        "css": "#111111",
+        "rgba": {
+          "r": 0.06666667014360428,
+          "g": 0.06666667014360428,
+          "b": 0.06666667014360428,
+          "a": 1
+        }
+      },
+      "text-secondary": {
+        "name": "Text/Secondary",
+        "figmaId": "VariableID:27:6156",
+        "type": "color",
+        "css": "#565656",
+        "rgba": {
+          "r": 0.33725491166114807,
+          "g": 0.33725491166114807,
+          "b": 0.33725491166114807,
+          "a": 1
+        }
+      },
+      "text-sublte": {
+        "name": "Text/Sublte",
+        "figmaId": "VariableID:27:6157",
+        "type": "color",
+        "css": "#d8d8d8",
+        "rgba": {
+          "r": 0.8470588326454163,
+          "g": 0.8470588326454163,
+          "b": 0.8470588326454163,
+          "a": 1
+        }
+      },
+      "text-invert": {
+        "name": "Text/Invert",
+        "figmaId": "VariableID:27:6158",
+        "type": "color",
+        "css": "#ffffff",
+        "rgba": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "text-brand": {
+        "name": "Text/Brand",
+        "figmaId": "VariableID:27:6159",
+        "type": "color",
+        "css": "#9e77ed",
+        "rgba": {
+          "r": 0.6196078658103943,
+          "g": 0.46666666865348816,
+          "b": 0.929411768913269,
+          "a": 1
+        }
+      },
+      "text-link": {
+        "name": "Text/Link",
+        "figmaId": "VariableID:32:6651",
+        "type": "color",
+        "css": "#4a90e2",
+        "rgba": {
+          "r": 0.29019609093666077,
+          "g": 0.5647059082984924,
+          "b": 0.886274516582489,
+          "a": 1
+        }
+      },
+      "icon-primary": {
+        "name": "Icon/Primary",
+        "figmaId": "VariableID:27:6510",
+        "type": "color",
+        "css": "#222222",
+        "rgba": {
+          "r": 0.13333334028720856,
+          "g": 0.13333334028720856,
+          "b": 0.13333334028720856,
+          "a": 1
+        }
+      },
+      "icon-invert": {
+        "name": "Icon/Invert",
+        "figmaId": "VariableID:32:6526",
+        "type": "color",
+        "css": "#ffffff",
+        "rgba": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "icon-secondary": {
+        "name": "Icon/Secondary",
+        "figmaId": "VariableID:128:43765",
+        "type": "color",
+        "css": "#565656",
+        "rgba": {
+          "r": 0.33725491166114807,
+          "g": 0.33725491166114807,
+          "b": 0.33725491166114807,
+          "a": 1
+        }
+      },
+      "icon-subtle": {
+        "name": "Icon/Subtle",
+        "figmaId": "VariableID:564:140250",
+        "type": "color",
+        "css": "#d8d8d8",
+        "rgba": {
+          "r": 0.8470588326454163,
+          "g": 0.8470588326454163,
+          "b": 0.8470588326454163,
+          "a": 1
+        }
+      },
+      "icon-brand": {
+        "name": "Icon/Brand",
+        "figmaId": "VariableID:564:140242",
+        "type": "color",
+        "css": "#9e77ed",
+        "rgba": {
+          "r": 0.6196078658103943,
+          "g": 0.46666666865348816,
+          "b": 0.929411768913269,
+          "a": 1
+        }
+      },
+      "icon-link": {
+        "name": "Icon/Link",
+        "figmaId": "VariableID:564:140247",
+        "type": "color",
+        "css": "#4a90e2",
+        "rgba": {
+          "r": 0.29019609093666077,
+          "g": 0.5647059082984924,
+          "b": 0.886274516582489,
+          "a": 1
+        }
+      },
+      "shadow-shadow": {
+        "name": "Shadow/Shadow",
+        "figmaId": "VariableID:589:9225",
+        "type": "color",
+        "css": "rgba(3, 12, 19, 0.1)",
+        "rgba": {
+          "r": 0.0117647061124444,
+          "g": 0.0470588244497776,
+          "b": 0.07450980693101883,
+          "a": 0.10000000149011612
+        }
+      },
+      "messaging-success": {
+        "name": "Messaging/Success",
+        "figmaId": "VariableID:27:6160",
+        "type": "color",
+        "css": "#44a43c",
+        "rgba": {
+          "r": 0.2666666805744171,
+          "g": 0.6431372761726379,
+          "b": 0.23529411852359772,
+          "a": 1
+        }
+      },
+      "messaging-error": {
+        "name": "Messaging/Error",
+        "figmaId": "VariableID:27:6162",
+        "type": "color",
+        "css": "#cc0066",
+        "rgba": {
+          "r": 0.800000011920929,
+          "g": 0,
+          "b": 0.4000000059604645,
+          "a": 1
+        }
+      },
+      "messaging-warning": {
+        "name": "Messaging/Warning",
+        "figmaId": "VariableID:27:6163",
+        "type": "color",
+        "css": "#d47500",
+        "rgba": {
+          "r": 0.8313725590705872,
+          "g": 0.4588235318660736,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "messaging-information": {
+        "name": "Messaging/Information",
+        "figmaId": "VariableID:27:6164",
+        "type": "color",
+        "css": "#336dce",
+        "rgba": {
+          "r": 0.20000000298023224,
+          "g": 0.4274509847164154,
+          "b": 0.8078431487083435,
+          "a": 1
+        }
+      },
+      "messaging-neutral": {
+        "name": "Messaging/Neutral",
+        "figmaId": "VariableID:27:6165",
+        "type": "color",
+        "css": "#677f94",
+        "rgba": {
+          "r": 0.40392157435417175,
+          "g": 0.49803921580314636,
+          "b": 0.5803921818733215,
+          "a": 1
+        }
+      },
+      "messaging-success-contrast": {
+        "name": "Messaging/Success - Contrast",
+        "figmaId": "VariableID:27:6521",
+        "type": "color",
+        "css": "#d3ecd1",
+        "rgba": {
+          "r": 0.8274509906768799,
+          "g": 0.9254902005195618,
+          "b": 0.8196078538894653,
+          "a": 1
+        }
+      },
+      "messaging-error-contrast": {
+        "name": "Messaging/Error - Contrast",
+        "figmaId": "VariableID:27:6522",
+        "type": "color",
+        "css": "#faddeb",
+        "rgba": {
+          "r": 0.9803921580314636,
+          "g": 0.8666666746139526,
+          "b": 0.9215686321258545,
+          "a": 1
+        }
+      },
+      "messaging-warning-contrast": {
+        "name": "Messaging/Warning - Contrast",
+        "figmaId": "VariableID:27:6523",
+        "type": "color",
+        "css": "#fff1c8",
+        "rgba": {
+          "r": 1,
+          "g": 0.9450980424880981,
+          "b": 0.7843137383460999,
+          "a": 1
+        }
+      },
+      "messaging-information-contrast": {
+        "name": "Messaging/Information - Contrast",
+        "figmaId": "VariableID:27:6524",
+        "type": "color",
+        "css": "#e0eef8",
+        "rgba": {
+          "r": 0.8784313797950745,
+          "g": 0.9333333373069763,
+          "b": 0.9725490212440491,
+          "a": 1
+        }
+      },
+      "messaging-neutral-contrast": {
+        "name": "Messaging/Neutral - Contrast",
+        "figmaId": "VariableID:27:6525",
+        "type": "color",
+        "css": "#ebf2f8",
+        "rgba": {
+          "r": 0.9215686321258545,
+          "g": 0.9490196108818054,
+          "b": 0.9725490212440491,
+          "a": 1
+        }
+      },
+      "border-minimal": {
+        "name": "Border/Minimal",
+        "figmaId": "VariableID:27:6170",
+        "type": "color",
+        "css": "#f9f9f9",
+        "rgba": {
+          "r": 0.9764705896377563,
+          "g": 0.9764705896377563,
+          "b": 0.9764705896377563,
+          "a": 1
+        }
+      },
+      "border-neutral": {
+        "name": "Border/Neutral",
+        "figmaId": "VariableID:27:6171",
+        "type": "color",
+        "css": "#5d7285",
+        "rgba": {
+          "r": 0.364705890417099,
+          "g": 0.4470588266849518,
+          "b": 0.5215686559677124,
+          "a": 1
+        }
+      },
+      "border-brand": {
+        "name": "Border/Brand",
+        "figmaId": "VariableID:579:75757",
+        "type": "color",
+        "css": "#9e77ed",
+        "rgba": {
+          "r": 0.6196078658103943,
+          "g": 0.46666666865348816,
+          "b": 0.929411768913269,
+          "a": 1
+        }
+      },
+      "border-contrast": {
+        "name": "Border/Contrast",
+        "figmaId": "VariableID:579:75758",
+        "type": "color",
+        "css": "#222222",
+        "rgba": {
+          "r": 0.13333334028720856,
+          "g": 0.13333334028720856,
+          "b": 0.13333334028720856,
+          "a": 1
+        }
+      },
+      "components-button-primary-resting": {
+        "name": "Components/Button/Primary - Resting",
+        "figmaId": "VariableID:27:6161",
+        "type": "color",
+        "css": "#9e77ed",
+        "rgba": {
+          "r": 0.6196078658103943,
+          "g": 0.46666666865348816,
+          "b": 0.929411768913269,
+          "a": 1
+        }
+      },
+      "components-checkbox-selected": {
+        "name": "Components/Checkbox/Selected",
+        "figmaId": "VariableID:567:141695",
+        "type": "color",
+        "css": "#677f94",
+        "rgba": {
+          "r": 0.40392157435417175,
+          "g": 0.49803921580314636,
+          "b": 0.5803921818733215,
+          "a": 1
+        }
+      },
+      "components-checkbox-border-unselected": {
+        "name": "Components/Checkbox/Border Unselected",
+        "figmaId": "VariableID:570:141807",
+        "type": "color",
+        "css": "#677f94",
+        "rgba": {
+          "r": 0.40392157435417175,
+          "g": 0.49803921580314636,
+          "b": 0.5803921818733215,
+          "a": 1
+        }
+      },
+      "components-checkbox-fill-neutral": {
+        "name": "Components/Checkbox/Fill Neutral",
+        "figmaId": "VariableID:570:141808",
+        "type": "color",
+        "css": "#ffffff",
+        "rgba": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "components-checkbox-border-error": {
+        "name": "Components/Checkbox/Border Error",
+        "figmaId": "VariableID:570:141809",
+        "type": "color",
+        "css": "#cc0066",
+        "rgba": {
+          "r": 0.800000011920929,
+          "g": 0,
+          "b": 0.4000000059604645,
+          "a": 1
+        }
+      },
+      "components-button-primary-hover": {
+        "name": "Components/Button/Primary - Hover",
+        "figmaId": "VariableID:32:6652",
+        "type": "color",
+        "css": "#b692f6",
+        "rgba": {
+          "r": 0.7137255072593689,
+          "g": 0.572549045085907,
+          "b": 0.9647058844566345,
+          "a": 1
+        }
+      },
+      "components-button-primary-click": {
+        "name": "Components/Button/Primary - Click",
+        "figmaId": "VariableID:32:6653",
+        "type": "color",
+        "css": "#7e5fbe",
+        "rgba": {
+          "r": 0.4941176474094391,
+          "g": 0.37254902720451355,
+          "b": 0.7450980544090271,
+          "a": 1
+        }
+      },
+      "components-button-primary-focus": {
+        "name": "Components/Button/Primary - Focus",
+        "figmaId": "VariableID:553:140156",
+        "type": "color",
+        "css": "#7e5fbe",
+        "rgba": {
+          "r": 0.4941176474094391,
+          "g": 0.37254902720451355,
+          "b": 0.7450980544090271,
+          "a": 1
+        }
+      },
+      "components-button-secondary-border": {
+        "name": "Components/Button/Secondary -Border",
+        "figmaId": "VariableID:32:6655",
+        "type": "color",
+        "css": "#8e6bd5",
+        "rgba": {
+          "r": 0.5568627715110779,
+          "g": 0.41960784792900085,
+          "b": 0.8352941274642944,
+          "a": 1
+        }
+      },
+      "components-button-secondary-fill-default": {
+        "name": "Components/Button/Secondary -Fill - Default",
+        "figmaId": "VariableID:32:8923",
+        "type": "color",
+        "css": "#ffffff",
+        "rgba": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "components-button-secondary-fill-hover": {
+        "name": "Components/Button/Secondary - Fill - Hover",
+        "figmaId": "VariableID:32:6656",
+        "type": "color",
+        "css": "#f9f9f9",
+        "rgba": {
+          "r": 0.9764705896377563,
+          "g": 0.9764705896377563,
+          "b": 0.9764705896377563,
+          "a": 1
+        }
+      },
+      "components-button-secondary-fill-click": {
+        "name": "Components/Button/Secondary - Fill - Click",
+        "figmaId": "VariableID:32:6657",
+        "type": "color",
+        "css": "#eaeaea",
+        "rgba": {
+          "r": 0.9176470637321472,
+          "g": 0.9176470637321472,
+          "b": 0.9176470637321472,
+          "a": 1
+        }
+      },
+      "components-button-secondary-fill-focus": {
+        "name": "Components/Button/Secondary - Fill - Focus",
+        "figmaId": "VariableID:32:6658",
+        "type": "color",
+        "css": "#eaeaea",
+        "rgba": {
+          "r": 0.9176470637321472,
+          "g": 0.9176470637321472,
+          "b": 0.9176470637321472,
+          "a": 1
+        }
+      },
+      "components-button-danger": {
+        "name": "Components/Button/Danger",
+        "figmaId": "VariableID:32:6659",
+        "type": "color",
+        "css": "#cc0066",
+        "rgba": {
+          "r": 0.800000011920929,
+          "g": 0,
+          "b": 0.4000000059604645,
+          "a": 1
+        }
+      },
+      "components-button-danger-hover": {
+        "name": "Components/Button/Danger - Hover",
+        "figmaId": "VariableID:32:6660",
+        "type": "color",
+        "css": "#d63385",
+        "rgba": {
+          "r": 0.8392156958580017,
+          "g": 0.20000000298023224,
+          "b": 0.5215686559677124,
+          "a": 1
+        }
+      },
+      "components-button-danger-click": {
+        "name": "Components/Button/Danger - Click",
+        "figmaId": "VariableID:32:6661",
+        "type": "color",
+        "css": "#b8005c",
+        "rgba": {
+          "r": 0.7215686440467834,
+          "g": 0,
+          "b": 0.3607843220233917,
+          "a": 1
+        }
+      },
+      "components-button-danger-focus": {
+        "name": "Components/Button/Danger - Focus",
+        "figmaId": "VariableID:32:6662",
+        "type": "color",
+        "css": "#b8005c",
+        "rgba": {
+          "r": 0.7215686440467834,
+          "g": 0,
+          "b": 0.3607843220233917,
+          "a": 1
+        }
+      },
+      "components-button-subtle-fill-focus": {
+        "name": "Components/Button/Subtle - Fill - Focus",
+        "figmaId": "VariableID:50:16213",
+        "type": "color",
+        "css": "#eaeaea",
+        "rgba": {
+          "r": 0.9176470637321472,
+          "g": 0.9176470637321472,
+          "b": 0.9176470637321472,
+          "a": 1
+        }
+      },
+      "components-button-subtle-fill-hover": {
+        "name": "Components/Button/Subtle - Fill - Hover",
+        "figmaId": "VariableID:50:16214",
+        "type": "color",
+        "css": "#f9f9f9",
+        "rgba": {
+          "r": 0.9764705896377563,
+          "g": 0.9764705896377563,
+          "b": 0.9764705896377563,
+          "a": 1
+        }
+      },
+      "components-button-subtle-fill-click": {
+        "name": "Components/Button/Subtle - Fill - Click",
+        "figmaId": "VariableID:50:16215",
+        "type": "color",
+        "css": "#eaeaea",
+        "rgba": {
+          "r": 0.9176470637321472,
+          "g": 0.9176470637321472,
+          "b": 0.9176470637321472,
+          "a": 1
+        }
+      },
+      "components-date-picker-resting": {
+        "name": "Components/Date Picker/Resting",
+        "figmaId": "VariableID:572:141822",
+        "type": "color",
+        "css": "#ffffff",
+        "rgba": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "components-date-picker-hover": {
+        "name": "Components/Date Picker/Hover",
+        "figmaId": "VariableID:572:141823",
+        "type": "color",
+        "css": "#ebf2f8",
+        "rgba": {
+          "r": 0.9215686321258545,
+          "g": 0.9490196108818054,
+          "b": 0.9725490212440491,
+          "a": 1
+        }
+      },
+      "components-date-picker-click": {
+        "name": "Components/Date Picker/Click",
+        "figmaId": "VariableID:572:141824",
+        "type": "color",
+        "css": "#a4b2bf",
+        "rgba": {
+          "r": 0.6431372761726379,
+          "g": 0.6980392336845398,
+          "b": 0.7490196228027344,
+          "a": 1
+        }
+      },
+      "components-date-picker-selected": {
+        "name": "Components/Date Picker/Selected",
+        "figmaId": "VariableID:572:141825",
+        "type": "color",
+        "css": "#5d7285",
+        "rgba": {
+          "r": 0.364705890417099,
+          "g": 0.4470588266849518,
+          "b": 0.5215686559677124,
+          "a": 1
+        }
+      },
+      "components-fields-resting": {
+        "name": "Components/Fields/Resting",
+        "figmaId": "VariableID:579:75748",
+        "type": "color",
+        "css": "#5d7285",
+        "rgba": {
+          "r": 0.364705890417099,
+          "g": 0.4470588266849518,
+          "b": 0.5215686559677124,
+          "a": 1
+        }
+      },
+      "components-fields-hover": {
+        "name": "Components/Fields/Hover",
+        "figmaId": "VariableID:579:75749",
+        "type": "color",
+        "css": "#222222",
+        "rgba": {
+          "r": 0.13333334028720856,
+          "g": 0.13333334028720856,
+          "b": 0.13333334028720856,
+          "a": 1
+        }
+      },
+      "components-fields-focus": {
+        "name": "Components/Fields/Focus",
+        "figmaId": "VariableID:579:75750",
+        "type": "color",
+        "css": "#9e77ed",
+        "rgba": {
+          "r": 0.6196078658103943,
+          "g": 0.46666666865348816,
+          "b": 0.929411768913269,
+          "a": 1
+        }
+      },
+      "components-fields-non-editable": {
+        "name": "Components/Fields/Non-Editable",
+        "figmaId": "VariableID:579:75754",
+        "type": "color",
+        "css": "#d8d8d8",
+        "rgba": {
+          "r": 0.8470588326454163,
+          "g": 0.8470588326454163,
+          "b": 0.8470588326454163,
+          "a": 1
+        }
+      },
+      "components-fields-fill": {
+        "name": "Components/Fields/Fill",
+        "figmaId": "VariableID:579:75756",
+        "type": "color",
+        "css": "#ffffff",
+        "rgba": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "components-action-menu-resting": {
+        "name": "Components/Action Menu/Resting",
+        "figmaId": "VariableID:584:104265",
+        "type": "color",
+        "css": "#ffffff",
+        "rgba": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "components-action-menu-hover": {
+        "name": "Components/Action Menu/Hover",
+        "figmaId": "VariableID:584:104266",
+        "type": "color",
+        "css": "#ebf2f8",
+        "rgba": {
+          "r": 0.9215686321258545,
+          "g": 0.9490196108818054,
+          "b": 0.9725490212440491,
+          "a": 1
+        }
+      },
+      "components-action-menu-divider": {
+        "name": "Components/Action Menu/Divider",
+        "figmaId": "VariableID:584:104269",
+        "type": "color",
+        "css": "#eaeaea",
+        "rgba": {
+          "r": 0.9176470637321472,
+          "g": 0.9176470637321472,
+          "b": 0.9176470637321472,
+          "a": 1
+        }
+      },
+      "components-radio-button-selected": {
+        "name": "Components/Radio Button/Selected",
+        "figmaId": "VariableID:584:104707",
+        "type": "color",
+        "css": "#677f94",
+        "rgba": {
+          "r": 0.40392157435417175,
+          "g": 0.49803921580314636,
+          "b": 0.5803921818733215,
+          "a": 1
+        }
+      },
+      "components-radio-button-border-unselected": {
+        "name": "Components/Radio Button/Border Unselected",
+        "figmaId": "VariableID:584:104708",
+        "type": "color",
+        "css": "#677f94",
+        "rgba": {
+          "r": 0.40392157435417175,
+          "g": 0.49803921580314636,
+          "b": 0.5803921818733215,
+          "a": 1
+        }
+      },
+      "components-radio-button-fill-neutral": {
+        "name": "Components/Radio Button/Fill Neutral",
+        "figmaId": "VariableID:584:104709",
+        "type": "color",
+        "css": "#ffffff",
+        "rgba": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "components-radio-button-border-error": {
+        "name": "Components/Radio Button/Border Error",
+        "figmaId": "VariableID:584:104710",
+        "type": "color",
+        "css": "#cc0066",
+        "rgba": {
+          "r": 0.800000011920929,
+          "g": 0,
+          "b": 0.4000000059604645,
+          "a": 1
+        }
+      },
+      "components-left-nav-selected": {
+        "name": "Components/Left Nav/Selected",
+        "figmaId": "VariableID:599:106607",
+        "type": "color",
+        "css": "#d6bbfb",
+        "rgba": {
+          "r": 0.8392156958580017,
+          "g": 0.7333333492279053,
+          "b": 0.9843137264251709,
+          "a": 1
+        }
+      },
+      "components-left-nav-unselected": {
+        "name": "Components/Left Nav/Unselected",
+        "figmaId": "VariableID:599:106608",
+        "type": "color",
+        "css": "#ffffff",
+        "rgba": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "components-left-nav-fill-unselected": {
+        "name": "Components/Left Nav/Fill Unselected",
+        "figmaId": "VariableID:599:106609",
+        "type": "color",
+        "css": "#101010",
+        "rgba": {
+          "r": 0.062745101749897,
+          "g": 0.062745101749897,
+          "b": 0.062745101749897,
+          "a": 1
+        }
+      },
+      "components-left-nav-fill-selected": {
+        "name": "Components/Left Nav/Fill Selected",
+        "figmaId": "VariableID:599:106611",
+        "type": "color",
+        "css": "#292929",
+        "rgba": {
+          "r": 0.16078431904315948,
+          "g": 0.16078431904315948,
+          "b": 0.16078431904315948,
+          "a": 1
+        }
+      },
+      "components-left-nav-fill-enviornment": {
+        "name": "Components/Left Nav/Fill Enviornment",
+        "figmaId": "VariableID:599:106612",
+        "type": "color",
+        "css": "#e5ac65",
+        "rgba": {
+          "r": 0.8980392217636108,
+          "g": 0.6745098233222961,
+          "b": 0.3960784375667572,
+          "a": 1
+        }
+      }
+    },
+    "dark": {
+      "surface-primary": {
+        "name": "Surface/Primary",
+        "figmaId": "VariableID:27:6154",
+        "type": "color",
+        "css": "#101010",
+        "rgba": {
+          "r": 0.062745101749897,
+          "g": 0.062745101749897,
+          "b": 0.062745101749897,
+          "a": 1
+        }
+      },
+      "surface-minimal": {
+        "name": "Surface/Minimal",
+        "figmaId": "VariableID:27:6166",
+        "type": "color",
+        "css": "#292929",
+        "rgba": {
+          "r": 0.16078431904315948,
+          "g": 0.16078431904315948,
+          "b": 0.16078431904315948,
+          "a": 1
+        }
+      },
+      "surface-seconday": {
+        "name": "Surface/Seconday",
+        "figmaId": "VariableID:27:6513",
+        "type": "color",
+        "css": "#34404a",
+        "rgba": {
+          "r": 0.20392157137393951,
+          "g": 0.250980406999588,
+          "b": 0.29019609093666077,
+          "a": 1
+        }
+      },
+      "surface-contrast": {
+        "name": "Surface/Contrast",
+        "figmaId": "VariableID:27:6514",
+        "type": "color",
+        "css": "#3e4c59",
+        "rgba": {
+          "r": 0.24313725531101227,
+          "g": 0.2980392277240753,
+          "b": 0.3490196168422699,
+          "a": 1
+        }
+      },
+      "surface-heavy-contrast": {
+        "name": "Surface/Heavy-Contrast",
+        "figmaId": "VariableID:27:6512",
+        "type": "color",
+        "css": "#d4d4d4",
+        "rgba": {
+          "r": 0.8313725590705872,
+          "g": 0.8313725590705872,
+          "b": 0.8313725590705872,
+          "a": 1
+        }
+      },
+      "surface-invert": {
+        "name": "Surface/Invert",
+        "figmaId": "VariableID:27:6517",
+        "type": "color",
+        "css": "#eaeaea",
+        "rgba": {
+          "r": 0.9176470637321472,
+          "g": 0.9176470637321472,
+          "b": 0.9176470637321472,
+          "a": 1
+        }
+      },
+      "surface-brand": {
+        "name": "Surface/Brand",
+        "figmaId": "VariableID:27:6167",
+        "type": "color",
+        "css": "#4f3c77",
+        "rgba": {
+          "r": 0.30980393290519714,
+          "g": 0.23529411852359772,
+          "b": 0.46666666865348816,
+          "a": 1
+        }
+      },
+      "surface-brand-heavy-contrast": {
+        "name": "Surface/Brand-heavy-contrast",
+        "figmaId": "VariableID:27:6511",
+        "type": "color",
+        "css": "#d6bbfb",
+        "rgba": {
+          "r": 0.8392156958580017,
+          "g": 0.7333333492279053,
+          "b": 0.9843137264251709,
+          "a": 1
+        }
+      },
+      "surface-positive": {
+        "name": "Surface/Positive",
+        "figmaId": "VariableID:27:6518",
+        "type": "color",
+        "css": "#4bb643",
+        "rgba": {
+          "r": 0.29411765933036804,
+          "g": 0.7137255072593689,
+          "b": 0.26274511218070984,
+          "a": 1
+        }
+      },
+      "surface-negative": {
+        "name": "Surface/Negative",
+        "figmaId": "VariableID:27:6519",
+        "type": "color",
+        "css": "#f04438",
+        "rgba": {
+          "r": 0.9411764740943909,
+          "g": 0.2666666805744171,
+          "b": 0.21960784494876862,
+          "a": 1
+        }
+      },
+      "text-primary": {
+        "name": "Text/Primary",
+        "figmaId": "VariableID:27:6155",
+        "type": "color",
+        "css": "#eaeaea",
+        "rgba": {
+          "r": 0.9176470637321472,
+          "g": 0.9176470637321472,
+          "b": 0.9176470637321472,
+          "a": 1
+        }
+      },
+      "text-secondary": {
+        "name": "Text/Secondary",
+        "figmaId": "VariableID:27:6156",
+        "type": "color",
+        "css": "#a9a9a9",
+        "rgba": {
+          "r": 0.6627451181411743,
+          "g": 0.6627451181411743,
+          "b": 0.6627451181411743,
+          "a": 1
+        }
+      },
+      "text-sublte": {
+        "name": "Text/Sublte",
+        "figmaId": "VariableID:27:6157",
+        "type": "color",
+        "css": "#696969",
+        "rgba": {
+          "r": 0.4117647111415863,
+          "g": 0.4117647111415863,
+          "b": 0.4117647111415863,
+          "a": 1
+        }
+      },
+      "text-invert": {
+        "name": "Text/Invert",
+        "figmaId": "VariableID:27:6158",
+        "type": "color",
+        "css": "#222222",
+        "rgba": {
+          "r": 0.13333334028720856,
+          "g": 0.13333334028720856,
+          "b": 0.13333334028720856,
+          "a": 1
+        }
+      },
+      "text-brand": {
+        "name": "Text/Brand",
+        "figmaId": "VariableID:27:6159",
+        "type": "color",
+        "css": "#d6bbfb",
+        "rgba": {
+          "r": 0.8392156958580017,
+          "g": 0.7333333492279053,
+          "b": 0.9843137264251709,
+          "a": 1
+        }
+      },
+      "text-link": {
+        "name": "Text/Link",
+        "figmaId": "VariableID:32:6651",
+        "type": "color",
+        "css": "#5ba3ed",
+        "rgba": {
+          "r": 0.35686275362968445,
+          "g": 0.6392157077789307,
+          "b": 0.929411768913269,
+          "a": 1
+        }
+      },
+      "icon-primary": {
+        "name": "Icon/Primary",
+        "figmaId": "VariableID:27:6510",
+        "type": "color",
+        "css": "#d4d4d4",
+        "rgba": {
+          "r": 0.8313725590705872,
+          "g": 0.8313725590705872,
+          "b": 0.8313725590705872,
+          "a": 1
+        }
+      },
+      "icon-invert": {
+        "name": "Icon/Invert",
+        "figmaId": "VariableID:32:6526",
+        "type": "color",
+        "css": "#101010",
+        "rgba": {
+          "r": 0.062745101749897,
+          "g": 0.062745101749897,
+          "b": 0.062745101749897,
+          "a": 1
+        }
+      },
+      "icon-secondary": {
+        "name": "Icon/Secondary",
+        "figmaId": "VariableID:128:43765",
+        "type": "color",
+        "css": "#a9a9a9",
+        "rgba": {
+          "r": 0.6627451181411743,
+          "g": 0.6627451181411743,
+          "b": 0.6627451181411743,
+          "a": 1
+        }
+      },
+      "icon-subtle": {
+        "name": "Icon/Subtle",
+        "figmaId": "VariableID:564:140250",
+        "type": "color",
+        "css": "#696969",
+        "rgba": {
+          "r": 0.4117647111415863,
+          "g": 0.4117647111415863,
+          "b": 0.4117647111415863,
+          "a": 1
+        }
+      },
+      "icon-brand": {
+        "name": "Icon/Brand",
+        "figmaId": "VariableID:564:140242",
+        "type": "color",
+        "css": "#9e77ed",
+        "rgba": {
+          "r": 0.6196078658103943,
+          "g": 0.46666666865348816,
+          "b": 0.929411768913269,
+          "a": 1
+        }
+      },
+      "icon-link": {
+        "name": "Icon/Link",
+        "figmaId": "VariableID:564:140247",
+        "type": "color",
+        "css": "#5ba3ed",
+        "rgba": {
+          "r": 0.35686275362968445,
+          "g": 0.6392157077789307,
+          "b": 0.929411768913269,
+          "a": 1
+        }
+      },
+      "shadow-shadow": {
+        "name": "Shadow/Shadow",
+        "figmaId": "VariableID:589:9225",
+        "type": "color",
+        "css": "rgba(213, 210, 233, 0.1)",
+        "rgba": {
+          "r": 0.8352941274642944,
+          "g": 0.8235294222831726,
+          "b": 0.9137254953384399,
+          "a": 0.10000000149011612
+        }
+      },
+      "messaging-success": {
+        "name": "Messaging/Success",
+        "figmaId": "VariableID:27:6160",
+        "type": "color",
+        "css": "#6fc569",
+        "rgba": {
+          "r": 0.43529412150382996,
+          "g": 0.772549033164978,
+          "b": 0.4117647111415863,
+          "a": 1
+        }
+      },
+      "messaging-error": {
+        "name": "Messaging/Error",
+        "figmaId": "VariableID:27:6162",
+        "type": "color",
+        "css": "#e062a1",
+        "rgba": {
+          "r": 0.8784313797950745,
+          "g": 0.3843137323856354,
+          "b": 0.6313725709915161,
+          "a": 1
+        }
+      },
+      "messaging-warning": {
+        "name": "Messaging/Warning",
+        "figmaId": "VariableID:27:6163",
+        "type": "color",
+        "css": "#e5ac65",
+        "rgba": {
+          "r": 0.8980392217636108,
+          "g": 0.6745098233222961,
+          "b": 0.3960784375667572,
+          "a": 1
+        }
+      },
+      "messaging-information": {
+        "name": "Messaging/Information",
+        "figmaId": "VariableID:27:6164",
+        "type": "color",
+        "css": "#5ba3ed",
+        "rgba": {
+          "r": 0.35686275362968445,
+          "g": 0.6392157077789307,
+          "b": 0.929411768913269,
+          "a": 1
+        }
+      },
+      "messaging-neutral": {
+        "name": "Messaging/Neutral",
+        "figmaId": "VariableID:27:6165",
+        "type": "color",
+        "css": "#8599a9",
+        "rgba": {
+          "r": 0.5215686559677124,
+          "g": 0.6000000238418579,
+          "b": 0.6627451181411743,
+          "a": 1
+        }
+      },
+      "messaging-success-contrast": {
+        "name": "Messaging/Success - Contrast",
+        "figmaId": "VariableID:27:6521",
+        "type": "color",
+        "css": "#1e491b",
+        "rgba": {
+          "r": 0.11764705926179886,
+          "g": 0.2862745225429535,
+          "b": 0.10588235408067703,
+          "a": 1
+        }
+      },
+      "messaging-error-contrast": {
+        "name": "Messaging/Error - Contrast",
+        "figmaId": "VariableID:27:6522",
+        "type": "color",
+        "css": "#660033",
+        "rgba": {
+          "r": 0.4000000059604645,
+          "g": 0,
+          "b": 0.20000000298023224,
+          "a": 1
+        }
+      },
+      "messaging-warning-contrast": {
+        "name": "Messaging/Warning - Contrast",
+        "figmaId": "VariableID:27:6523",
+        "type": "color",
+        "css": "#6a3b00",
+        "rgba": {
+          "r": 0.4156862795352936,
+          "g": 0.23137255012989044,
+          "b": 0,
+          "a": 1
+        }
+      },
+      "messaging-information-contrast": {
+        "name": "Messaging/Information - Contrast",
+        "figmaId": "VariableID:27:6524",
+        "type": "color",
+        "css": "#254871",
+        "rgba": {
+          "r": 0.14509804546833038,
+          "g": 0.2823529541492462,
+          "b": 0.4431372582912445,
+          "a": 1
+        }
+      },
+      "messaging-neutral-contrast": {
+        "name": "Messaging/Neutral - Contrast",
+        "figmaId": "VariableID:27:6525",
+        "type": "color",
+        "css": "#3e4c59",
+        "rgba": {
+          "r": 0.24313725531101227,
+          "g": 0.2980392277240753,
+          "b": 0.3490196168422699,
+          "a": 1
+        }
+      },
+      "border-minimal": {
+        "name": "Border/Minimal",
+        "figmaId": "VariableID:27:6170",
+        "type": "color",
+        "css": "#292929",
+        "rgba": {
+          "r": 0.16078431904315948,
+          "g": 0.16078431904315948,
+          "b": 0.16078431904315948,
+          "a": 1
+        }
+      },
+      "border-neutral": {
+        "name": "Border/Neutral",
+        "figmaId": "VariableID:27:6171",
+        "type": "color",
+        "css": "#768c9f",
+        "rgba": {
+          "r": 0.4627451002597809,
+          "g": 0.5490196347236633,
+          "b": 0.6235294342041016,
+          "a": 1
+        }
+      },
+      "border-brand": {
+        "name": "Border/Brand",
+        "figmaId": "VariableID:579:75757",
+        "type": "color",
+        "css": "#d6bbfb",
+        "rgba": {
+          "r": 0.8392156958580017,
+          "g": 0.7333333492279053,
+          "b": 0.9843137264251709,
+          "a": 1
+        }
+      },
+      "border-contrast": {
+        "name": "Border/Contrast",
+        "figmaId": "VariableID:579:75758",
+        "type": "color",
+        "css": "#d4d4d4",
+        "rgba": {
+          "r": 0.8313725590705872,
+          "g": 0.8313725590705872,
+          "b": 0.8313725590705872,
+          "a": 1
+        }
+      },
+      "components-button-primary-resting": {
+        "name": "Components/Button/Primary - Resting",
+        "figmaId": "VariableID:27:6161",
+        "type": "color",
+        "css": "#d6bbfb",
+        "rgba": {
+          "r": 0.8392156958580017,
+          "g": 0.7333333492279053,
+          "b": 0.9843137264251709,
+          "a": 1
+        }
+      },
+      "components-checkbox-selected": {
+        "name": "Components/Checkbox/Selected",
+        "figmaId": "VariableID:567:141695",
+        "type": "color",
+        "css": "#8599a9",
+        "rgba": {
+          "r": 0.5215686559677124,
+          "g": 0.6000000238418579,
+          "b": 0.6627451181411743,
+          "a": 1
+        }
+      },
+      "components-checkbox-border-unselected": {
+        "name": "Components/Checkbox/Border Unselected",
+        "figmaId": "VariableID:570:141807",
+        "type": "color",
+        "css": "#8599a9",
+        "rgba": {
+          "r": 0.5215686559677124,
+          "g": 0.6000000238418579,
+          "b": 0.6627451181411743,
+          "a": 1
+        }
+      },
+      "components-checkbox-fill-neutral": {
+        "name": "Components/Checkbox/Fill Neutral",
+        "figmaId": "VariableID:570:141808",
+        "type": "color",
+        "css": "#292929",
+        "rgba": {
+          "r": 0.16078431904315948,
+          "g": 0.16078431904315948,
+          "b": 0.16078431904315948,
+          "a": 1
+        }
+      },
+      "components-checkbox-border-error": {
+        "name": "Components/Checkbox/Border Error",
+        "figmaId": "VariableID:570:141809",
+        "type": "color",
+        "css": "#e062a1",
+        "rgba": {
+          "r": 0.8784313797950745,
+          "g": 0.3843137323856354,
+          "b": 0.6313725709915161,
+          "a": 1
+        }
+      },
+      "components-button-primary-hover": {
+        "name": "Components/Button/Primary - Hover",
+        "figmaId": "VariableID:32:6652",
+        "type": "color",
+        "css": "#b692f6",
+        "rgba": {
+          "r": 0.7137255072593689,
+          "g": 0.572549045085907,
+          "b": 0.9647058844566345,
+          "a": 1
+        }
+      },
+      "components-button-primary-click": {
+        "name": "Components/Button/Primary - Click",
+        "figmaId": "VariableID:32:6653",
+        "type": "color",
+        "css": "#7e5fbe",
+        "rgba": {
+          "r": 0.4941176474094391,
+          "g": 0.37254902720451355,
+          "b": 0.7450980544090271,
+          "a": 1
+        }
+      },
+      "components-button-primary-focus": {
+        "name": "Components/Button/Primary - Focus",
+        "figmaId": "VariableID:553:140156",
+        "type": "color",
+        "css": "#7e5fbe",
+        "rgba": {
+          "r": 0.4941176474094391,
+          "g": 0.37254902720451355,
+          "b": 0.7450980544090271,
+          "a": 1
+        }
+      },
+      "components-button-secondary-border": {
+        "name": "Components/Button/Secondary -Border",
+        "figmaId": "VariableID:32:6655",
+        "type": "color",
+        "css": "#8e6bd5",
+        "rgba": {
+          "r": 0.5568627715110779,
+          "g": 0.41960784792900085,
+          "b": 0.8352941274642944,
+          "a": 1
+        }
+      },
+      "components-button-secondary-fill-default": {
+        "name": "Components/Button/Secondary -Fill - Default",
+        "figmaId": "VariableID:32:8923",
+        "type": "color",
+        "css": "#101010",
+        "rgba": {
+          "r": 0.062745101749897,
+          "g": 0.062745101749897,
+          "b": 0.062745101749897,
+          "a": 1
+        }
+      },
+      "components-button-secondary-fill-hover": {
+        "name": "Components/Button/Secondary - Fill - Hover",
+        "figmaId": "VariableID:32:6656",
+        "type": "color",
+        "css": "#292929",
+        "rgba": {
+          "r": 0.16078431904315948,
+          "g": 0.16078431904315948,
+          "b": 0.16078431904315948,
+          "a": 1
+        }
+      },
+      "components-button-secondary-fill-click": {
+        "name": "Components/Button/Secondary - Fill - Click",
+        "figmaId": "VariableID:32:6657",
+        "type": "color",
+        "css": "#3e3e3e",
+        "rgba": {
+          "r": 0.24313725531101227,
+          "g": 0.24313725531101227,
+          "b": 0.24313725531101227,
+          "a": 1
+        }
+      },
+      "components-button-secondary-fill-focus": {
+        "name": "Components/Button/Secondary - Fill - Focus",
+        "figmaId": "VariableID:32:6658",
+        "type": "color",
+        "css": "#3e3e3e",
+        "rgba": {
+          "r": 0.24313725531101227,
+          "g": 0.24313725531101227,
+          "b": 0.24313725531101227,
+          "a": 1
+        }
+      },
+      "components-button-danger": {
+        "name": "Components/Button/Danger",
+        "figmaId": "VariableID:32:6659",
+        "type": "color",
+        "css": "#e062a1",
+        "rgba": {
+          "r": 0.8784313797950745,
+          "g": 0.3843137323856354,
+          "b": 0.6313725709915161,
+          "a": 1
+        }
+      },
+      "components-button-danger-hover": {
+        "name": "Components/Button/Danger - Hover",
+        "figmaId": "VariableID:32:6660",
+        "type": "color",
+        "css": "#d63385",
+        "rgba": {
+          "r": 0.8392156958580017,
+          "g": 0.20000000298023224,
+          "b": 0.5215686559677124,
+          "a": 1
+        }
+      },
+      "components-button-danger-click": {
+        "name": "Components/Button/Danger - Click",
+        "figmaId": "VariableID:32:6661",
+        "type": "color",
+        "css": "#b8005c",
+        "rgba": {
+          "r": 0.7215686440467834,
+          "g": 0,
+          "b": 0.3607843220233917,
+          "a": 1
+        }
+      },
+      "components-button-danger-focus": {
+        "name": "Components/Button/Danger - Focus",
+        "figmaId": "VariableID:32:6662",
+        "type": "color",
+        "css": "#b8005c",
+        "rgba": {
+          "r": 0.7215686440467834,
+          "g": 0,
+          "b": 0.3607843220233917,
+          "a": 1
+        }
+      },
+      "components-button-subtle-fill-focus": {
+        "name": "Components/Button/Subtle - Fill - Focus",
+        "figmaId": "VariableID:50:16213",
+        "type": "color",
+        "css": "#3e3e3e",
+        "rgba": {
+          "r": 0.24313725531101227,
+          "g": 0.24313725531101227,
+          "b": 0.24313725531101227,
+          "a": 1
+        }
+      },
+      "components-button-subtle-fill-hover": {
+        "name": "Components/Button/Subtle - Fill - Hover",
+        "figmaId": "VariableID:50:16214",
+        "type": "color",
+        "css": "#292929",
+        "rgba": {
+          "r": 0.16078431904315948,
+          "g": 0.16078431904315948,
+          "b": 0.16078431904315948,
+          "a": 1
+        }
+      },
+      "components-button-subtle-fill-click": {
+        "name": "Components/Button/Subtle - Fill - Click",
+        "figmaId": "VariableID:50:16215",
+        "type": "color",
+        "css": "#3e3e3e",
+        "rgba": {
+          "r": 0.24313725531101227,
+          "g": 0.24313725531101227,
+          "b": 0.24313725531101227,
+          "a": 1
+        }
+      },
+      "components-date-picker-resting": {
+        "name": "Components/Date Picker/Resting",
+        "figmaId": "VariableID:572:141822",
+        "type": "color",
+        "css": "#101010",
+        "rgba": {
+          "r": 0.062745101749897,
+          "g": 0.062745101749897,
+          "b": 0.062745101749897,
+          "a": 1
+        }
+      },
+      "components-date-picker-hover": {
+        "name": "Components/Date Picker/Hover",
+        "figmaId": "VariableID:572:141823",
+        "type": "color",
+        "css": "#292929",
+        "rgba": {
+          "r": 0.16078431904315948,
+          "g": 0.16078431904315948,
+          "b": 0.16078431904315948,
+          "a": 1
+        }
+      },
+      "components-date-picker-click": {
+        "name": "Components/Date Picker/Click",
+        "figmaId": "VariableID:572:141824",
+        "type": "color",
+        "css": "#3e4c59",
+        "rgba": {
+          "r": 0.24313725531101227,
+          "g": 0.2980392277240753,
+          "b": 0.3490196168422699,
+          "a": 1
+        }
+      },
+      "components-date-picker-selected": {
+        "name": "Components/Date Picker/Selected",
+        "figmaId": "VariableID:572:141825",
+        "type": "color",
+        "css": "#8599a9",
+        "rgba": {
+          "r": 0.5215686559677124,
+          "g": 0.6000000238418579,
+          "b": 0.6627451181411743,
+          "a": 1
+        }
+      },
+      "components-fields-resting": {
+        "name": "Components/Fields/Resting",
+        "figmaId": "VariableID:579:75748",
+        "type": "color",
+        "css": "#768c9f",
+        "rgba": {
+          "r": 0.4627451002597809,
+          "g": 0.5490196347236633,
+          "b": 0.6235294342041016,
+          "a": 1
+        }
+      },
+      "components-fields-hover": {
+        "name": "Components/Fields/Hover",
+        "figmaId": "VariableID:579:75749",
+        "type": "color",
+        "css": "#d4d4d4",
+        "rgba": {
+          "r": 0.8313725590705872,
+          "g": 0.8313725590705872,
+          "b": 0.8313725590705872,
+          "a": 1
+        }
+      },
+      "components-fields-focus": {
+        "name": "Components/Fields/Focus",
+        "figmaId": "VariableID:579:75750",
+        "type": "color",
+        "css": "#d6bbfb",
+        "rgba": {
+          "r": 0.8392156958580017,
+          "g": 0.7333333492279053,
+          "b": 0.9843137264251709,
+          "a": 1
+        }
+      },
+      "components-fields-non-editable": {
+        "name": "Components/Fields/Non-Editable",
+        "figmaId": "VariableID:579:75754",
+        "type": "color",
+        "css": "#545454",
+        "rgba": {
+          "r": 0.3294117748737335,
+          "g": 0.3294117748737335,
+          "b": 0.3294117748737335,
+          "a": 1
+        }
+      },
+      "components-fields-fill": {
+        "name": "Components/Fields/Fill",
+        "figmaId": "VariableID:579:75756",
+        "type": "color",
+        "css": "#101010",
+        "rgba": {
+          "r": 0.062745101749897,
+          "g": 0.062745101749897,
+          "b": 0.062745101749897,
+          "a": 1
+        }
+      },
+      "components-action-menu-resting": {
+        "name": "Components/Action Menu/Resting",
+        "figmaId": "VariableID:584:104265",
+        "type": "color",
+        "css": "#292929",
+        "rgba": {
+          "r": 0.16078431904315948,
+          "g": 0.16078431904315948,
+          "b": 0.16078431904315948,
+          "a": 1
+        }
+      },
+      "components-action-menu-hover": {
+        "name": "Components/Action Menu/Hover",
+        "figmaId": "VariableID:584:104266",
+        "type": "color",
+        "css": "#34404a",
+        "rgba": {
+          "r": 0.20392157137393951,
+          "g": 0.250980406999588,
+          "b": 0.29019609093666077,
+          "a": 1
+        }
+      },
+      "components-action-menu-divider": {
+        "name": "Components/Action Menu/Divider",
+        "figmaId": "VariableID:584:104269",
+        "type": "color",
+        "css": "#3e3e3e",
+        "rgba": {
+          "r": 0.24313725531101227,
+          "g": 0.24313725531101227,
+          "b": 0.24313725531101227,
+          "a": 1
+        }
+      },
+      "components-radio-button-selected": {
+        "name": "Components/Radio Button/Selected",
+        "figmaId": "VariableID:584:104707",
+        "type": "color",
+        "css": "#8599a9",
+        "rgba": {
+          "r": 0.5215686559677124,
+          "g": 0.6000000238418579,
+          "b": 0.6627451181411743,
+          "a": 1
+        }
+      },
+      "components-radio-button-border-unselected": {
+        "name": "Components/Radio Button/Border Unselected",
+        "figmaId": "VariableID:584:104708",
+        "type": "color",
+        "css": "#8599a9",
+        "rgba": {
+          "r": 0.5215686559677124,
+          "g": 0.6000000238418579,
+          "b": 0.6627451181411743,
+          "a": 1
+        }
+      },
+      "components-radio-button-fill-neutral": {
+        "name": "Components/Radio Button/Fill Neutral",
+        "figmaId": "VariableID:584:104709",
+        "type": "color",
+        "css": "#292929",
+        "rgba": {
+          "r": 0.16078431904315948,
+          "g": 0.16078431904315948,
+          "b": 0.16078431904315948,
+          "a": 1
+        }
+      },
+      "components-radio-button-border-error": {
+        "name": "Components/Radio Button/Border Error",
+        "figmaId": "VariableID:584:104710",
+        "type": "color",
+        "css": "#e062a1",
+        "rgba": {
+          "r": 0.8784313797950745,
+          "g": 0.3843137323856354,
+          "b": 0.6313725709915161,
+          "a": 1
+        }
+      },
+      "components-left-nav-selected": {
+        "name": "Components/Left Nav/Selected",
+        "figmaId": "VariableID:599:106607",
+        "type": "color",
+        "css": "#d6bbfb",
+        "rgba": {
+          "r": 0.8392156958580017,
+          "g": 0.7333333492279053,
+          "b": 0.9843137264251709,
+          "a": 1
+        }
+      },
+      "components-left-nav-unselected": {
+        "name": "Components/Left Nav/Unselected",
+        "figmaId": "VariableID:599:106608",
+        "type": "color",
+        "css": "#ffffff",
+        "rgba": {
+          "r": 1,
+          "g": 1,
+          "b": 1,
+          "a": 1
+        }
+      },
+      "components-left-nav-fill-unselected": {
+        "name": "Components/Left Nav/Fill Unselected",
+        "figmaId": "VariableID:599:106609",
+        "type": "color",
+        "css": "#101010",
+        "rgba": {
+          "r": 0.062745101749897,
+          "g": 0.062745101749897,
+          "b": 0.062745101749897,
+          "a": 1
+        }
+      },
+      "components-left-nav-fill-selected": {
+        "name": "Components/Left Nav/Fill Selected",
+        "figmaId": "VariableID:599:106611",
+        "type": "color",
+        "css": "#545454",
+        "rgba": {
+          "r": 0.3294117748737335,
+          "g": 0.3294117748737335,
+          "b": 0.3294117748737335,
+          "a": 1
+        }
+      },
+      "components-left-nav-fill-enviornment": {
+        "name": "Components/Left Nav/Fill Enviornment",
+        "figmaId": "VariableID:599:106612",
+        "type": "color",
+        "css": "#e5ac65",
+        "rgba": {
+          "r": 0.8980392217636108,
+          "g": 0.6745098233222961,
+          "b": 0.3960784375667572,
+          "a": 1
+        }
+      }
+    }
+  },
+  "primitives": {
+    "spacing-1": {
+      "name": "Spacing/1",
+      "figmaId": "VariableID:27:6141",
+      "type": "dimension",
+      "css": "4px",
+      "value": 4
+    },
+    "typeface-weight-regular": {
+      "name": "Typeface/Weight/Regular",
+      "figmaId": "VariableID:523:54217",
+      "type": "string",
+      "css": "Regular",
+      "value": "Regular"
+    },
+    "typeface-weight-medium": {
+      "name": "Typeface/Weight/Medium",
+      "figmaId": "VariableID:523:54218",
+      "type": "string",
+      "css": "Medium",
+      "value": "Medium"
+    },
+    "typeface-weight-semibold": {
+      "name": "Typeface/Weight/Semibold",
+      "figmaId": "VariableID:523:54219",
+      "type": "string",
+      "css": "Semibold",
+      "value": "Semibold"
+    },
+    "typeface-weight-bold": {
+      "name": "Typeface/Weight/Bold",
+      "figmaId": "VariableID:523:54220",
+      "type": "string",
+      "css": "Bold",
+      "value": "Bold"
+    },
+    "typeface-weight-italic": {
+      "name": "Typeface/Weight/Italic",
+      "figmaId": "VariableID:523:78442",
+      "type": "string",
+      "css": "Italic",
+      "value": "Italic"
+    },
+    "typeface-size-xsm": {
+      "name": "Typeface/Size/xsm",
+      "figmaId": "VariableID:523:54221",
+      "type": "dimension",
+      "css": "9px",
+      "value": 9
+    },
+    "typeface-size-sm": {
+      "name": "Typeface/Size/sm",
+      "figmaId": "VariableID:523:54222",
+      "type": "dimension",
+      "css": "11px",
+      "value": 11
+    },
+    "typeface-size-md": {
+      "name": "Typeface/Size/md",
+      "figmaId": "VariableID:523:54223",
+      "type": "dimension",
+      "css": "12px",
+      "value": 12
+    },
+    "typeface-size-lg": {
+      "name": "Typeface/Size/lg",
+      "figmaId": "VariableID:523:54224",
+      "type": "dimension",
+      "css": "13px",
+      "value": 13
+    },
+    "typeface-size-xl": {
+      "name": "Typeface/Size/xl",
+      "figmaId": "VariableID:523:54226",
+      "type": "dimension",
+      "css": "16px",
+      "value": 16
+    },
+    "typeface-size-2xl": {
+      "name": "Typeface/Size/2xl",
+      "figmaId": "VariableID:523:54227",
+      "type": "dimension",
+      "css": "18px",
+      "value": 18
+    },
+    "typeface-size-3xl": {
+      "name": "Typeface/Size/3xl",
+      "figmaId": "VariableID:523:54228",
+      "type": "dimension",
+      "css": "20px",
+      "value": 20
+    },
+    "typeface-size-4xl": {
+      "name": "Typeface/Size/4xl",
+      "figmaId": "VariableID:523:54229",
+      "type": "dimension",
+      "css": "24px",
+      "value": 24
+    },
+    "typeface-size-4xl-2": {
+      "name": "Typeface/Size/4xl 2",
+      "figmaId": "VariableID:523:78441",
+      "type": "dimension",
+      "css": "36px",
+      "value": 36
+    },
+    "typeface-family-header": {
+      "name": "Typeface/Family/Header",
+      "figmaId": "VariableID:523:54209",
+      "type": "string",
+      "css": "IBM Plex Sans",
+      "value": "IBM Plex Sans"
+    },
+    "typeface-family-body": {
+      "name": "Typeface/Family/Body",
+      "figmaId": "VariableID:523:54213",
+      "type": "string",
+      "css": "IBM Plex Sans",
+      "value": "IBM Plex Sans"
+    },
+    "typeface-family-label": {
+      "name": "Typeface/Family/Label",
+      "figmaId": "VariableID:523:54214",
+      "type": "string",
+      "css": "IBM Plex Sans ",
+      "value": "IBM Plex Sans "
+    },
+    "typeface-family-helper-text": {
+      "name": "Typeface/Family/Helper Text",
+      "figmaId": "VariableID:523:54215",
+      "type": "string",
+      "css": "IBM Plex Sans ",
+      "value": "IBM Plex Sans "
+    },
+    "typeface-family-link": {
+      "name": "Typeface/Family/Link",
+      "figmaId": "VariableID:523:54216",
+      "type": "string",
+      "css": "IBM Plex Sans ",
+      "value": "IBM Plex Sans "
+    },
+    "spacing-2": {
+      "name": "Spacing/2",
+      "figmaId": "VariableID:27:6142",
+      "type": "dimension",
+      "css": "6px",
+      "value": 6
+    },
+    "spacing-3": {
+      "name": "Spacing/3",
+      "figmaId": "VariableID:27:6145",
+      "type": "dimension",
+      "css": "8px",
+      "value": 8
+    },
+    "spacing-4": {
+      "name": "Spacing/4",
+      "figmaId": "VariableID:27:6143",
+      "type": "dimension",
+      "css": "12px",
+      "value": 12
+    },
+    "spacing-5": {
+      "name": "Spacing/5",
+      "figmaId": "VariableID:27:6144",
+      "type": "dimension",
+      "css": "16px",
+      "value": 16
+    },
+    "spacing-6": {
+      "name": "Spacing/6",
+      "figmaId": "VariableID:27:6146",
+      "type": "dimension",
+      "css": "24px",
+      "value": 24
+    },
+    "spacing-7": {
+      "name": "Spacing/7",
+      "figmaId": "VariableID:27:6147",
+      "type": "dimension",
+      "css": "32px",
+      "value": 32
+    },
+    "spacing-8": {
+      "name": "Spacing/8",
+      "figmaId": "VariableID:27:6148",
+      "type": "dimension",
+      "css": "40px",
+      "value": 40
+    },
+    "spacing-9": {
+      "name": "Spacing/9",
+      "figmaId": "VariableID:27:6149",
+      "type": "dimension",
+      "css": "48px",
+      "value": 48
+    },
+    "spacing-10": {
+      "name": "Spacing/10",
+      "figmaId": "VariableID:27:6150",
+      "type": "dimension",
+      "css": "56px",
+      "value": 56
+    },
+    "spacing-11": {
+      "name": "Spacing/11",
+      "figmaId": "VariableID:27:6151",
+      "type": "dimension",
+      "css": "64px",
+      "value": 64
+    },
+    "spacing-12": {
+      "name": "Spacing/12",
+      "figmaId": "VariableID:27:6152",
+      "type": "dimension",
+      "css": "72px",
+      "value": 72
+    },
+    "spacing-13": {
+      "name": "Spacing/13",
+      "figmaId": "VariableID:27:6153",
+      "type": "dimension",
+      "css": "80px",
+      "value": 80
+    },
+    "typeface-family-annotation": {
+      "name": "Typeface/Family/Annotation",
+      "figmaId": "VariableID:523:78440",
+      "type": "string",
+      "css": "Averia Libre",
+      "value": "Averia Libre"
+    },
+    "color-neutral-light-0": {
+      "name": "Color/Neutral Light/0",
+      "figmaId": "VariableID:21:6037",
+      "type": "color",
+      "css": "#ffffff",
+      "rgba": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      }
+    },
+    "color-neutral-dark-0": {
+      "name": "Color/Neutral Dark/0",
+      "figmaId": "VariableID:531:78604",
+      "type": "color",
+      "css": "#101010",
+      "rgba": {
+        "r": 0.062745101749897,
+        "g": 0.062745101749897,
+        "b": 0.062745101749897,
+        "a": 1
+      }
+    },
+    "color-neutral-dark-100": {
+      "name": "Color/Neutral Dark/100",
+      "figmaId": "VariableID:531:78605",
+      "type": "color",
+      "css": "#292929",
+      "rgba": {
+        "r": 0.16078431904315948,
+        "g": 0.16078431904315948,
+        "b": 0.16078431904315948,
+        "a": 1
+      }
+    },
+    "color-neutral-dark-200": {
+      "name": "Color/Neutral Dark/200",
+      "figmaId": "VariableID:531:78606",
+      "type": "color",
+      "css": "#3e3e3e",
+      "rgba": {
+        "r": 0.24313725531101227,
+        "g": 0.24313725531101227,
+        "b": 0.24313725531101227,
+        "a": 1
+      }
+    },
+    "color-neutral-dark-300": {
+      "name": "Color/Neutral Dark/300",
+      "figmaId": "VariableID:531:78607",
+      "type": "color",
+      "css": "#545454",
+      "rgba": {
+        "r": 0.3294117748737335,
+        "g": 0.3294117748737335,
+        "b": 0.3294117748737335,
+        "a": 1
+      }
+    },
+    "color-neutral-dark-400": {
+      "name": "Color/Neutral Dark/400",
+      "figmaId": "VariableID:531:78608",
+      "type": "color",
+      "css": "#696969",
+      "rgba": {
+        "r": 0.4117647111415863,
+        "g": 0.4117647111415863,
+        "b": 0.4117647111415863,
+        "a": 1
+      }
+    },
+    "color-neutral-dark-500": {
+      "name": "Color/Neutral Dark/500",
+      "figmaId": "VariableID:531:78609",
+      "type": "color",
+      "css": "#7f7f7f",
+      "rgba": {
+        "r": 0.49803921580314636,
+        "g": 0.49803921580314636,
+        "b": 0.49803921580314636,
+        "a": 1
+      }
+    },
+    "color-neutral-dark-600": {
+      "name": "Color/Neutral Dark/600",
+      "figmaId": "VariableID:531:78610",
+      "type": "color",
+      "css": "#949494",
+      "rgba": {
+        "r": 0.5803921818733215,
+        "g": 0.5803921818733215,
+        "b": 0.5803921818733215,
+        "a": 1
+      }
+    },
+    "color-neutral-dark-700": {
+      "name": "Color/Neutral Dark/700",
+      "figmaId": "VariableID:531:78611",
+      "type": "color",
+      "css": "#a9a9a9",
+      "rgba": {
+        "r": 0.6627451181411743,
+        "g": 0.6627451181411743,
+        "b": 0.6627451181411743,
+        "a": 1
+      }
+    },
+    "color-neutral-dark-800": {
+      "name": "Color/Neutral Dark/800",
+      "figmaId": "VariableID:531:78612",
+      "type": "color",
+      "css": "#bfbfbf",
+      "rgba": {
+        "r": 0.7490196228027344,
+        "g": 0.7490196228027344,
+        "b": 0.7490196228027344,
+        "a": 1
+      }
+    },
+    "color-neutral-dark-900": {
+      "name": "Color/Neutral Dark/900",
+      "figmaId": "VariableID:531:78613",
+      "type": "color",
+      "css": "#d4d4d4",
+      "rgba": {
+        "r": 0.8313725590705872,
+        "g": 0.8313725590705872,
+        "b": 0.8313725590705872,
+        "a": 1
+      }
+    },
+    "color-neutral-dark-1000": {
+      "name": "Color/Neutral Dark/1000",
+      "figmaId": "VariableID:531:78614",
+      "type": "color",
+      "css": "#eaeaea",
+      "rgba": {
+        "r": 0.9176470637321472,
+        "g": 0.9176470637321472,
+        "b": 0.9176470637321472,
+        "a": 1
+      }
+    },
+    "color-neutral-light-100": {
+      "name": "Color/Neutral Light/100",
+      "figmaId": "VariableID:21:6047",
+      "type": "color",
+      "css": "#f9f9f9",
+      "rgba": {
+        "r": 0.9764705896377563,
+        "g": 0.9764705896377563,
+        "b": 0.9764705896377563,
+        "a": 1
+      }
+    },
+    "color-neutral-light-200": {
+      "name": "Color/Neutral Light/200",
+      "figmaId": "VariableID:21:6046",
+      "type": "color",
+      "css": "#eaeaea",
+      "rgba": {
+        "r": 0.9176470637321472,
+        "g": 0.9176470637321472,
+        "b": 0.9176470637321472,
+        "a": 1
+      }
+    },
+    "color-neutral-light-300": {
+      "name": "Color/Neutral Light/300",
+      "figmaId": "VariableID:21:6044",
+      "type": "color",
+      "css": "#d8d8d8",
+      "rgba": {
+        "r": 0.8470588326454163,
+        "g": 0.8470588326454163,
+        "b": 0.8470588326454163,
+        "a": 1
+      }
+    },
+    "color-neutral-light-400": {
+      "name": "Color/Neutral Light/400",
+      "figmaId": "VariableID:21:6045",
+      "type": "color",
+      "css": "#c4c4c4",
+      "rgba": {
+        "r": 0.7686274647712708,
+        "g": 0.7686274647712708,
+        "b": 0.7686274647712708,
+        "a": 1
+      }
+    },
+    "color-neutral-light-500": {
+      "name": "Color/Neutral Light/500",
+      "figmaId": "VariableID:21:6041",
+      "type": "color",
+      "css": "#ababab",
+      "rgba": {
+        "r": 0.6705882549285889,
+        "g": 0.6705882549285889,
+        "b": 0.6705882549285889,
+        "a": 1
+      }
+    },
+    "color-neutral-light-600": {
+      "name": "Color/Neutral Light/600",
+      "figmaId": "VariableID:21:6043",
+      "type": "color",
+      "css": "#9a9a9a",
+      "rgba": {
+        "r": 0.6039215922355652,
+        "g": 0.6039215922355652,
+        "b": 0.6039215922355652,
+        "a": 1
+      }
+    },
+    "color-neutral-light-700": {
+      "name": "Color/Neutral Light/700",
+      "figmaId": "VariableID:21:6040",
+      "type": "color",
+      "css": "#565656",
+      "rgba": {
+        "r": 0.33725491166114807,
+        "g": 0.33725491166114807,
+        "b": 0.33725491166114807,
+        "a": 1
+      }
+    },
+    "color-neutral-light-800": {
+      "name": "Color/Neutral Light/800",
+      "figmaId": "VariableID:21:6038",
+      "type": "color",
+      "css": "#444444",
+      "rgba": {
+        "r": 0.2666666805744171,
+        "g": 0.2666666805744171,
+        "b": 0.2666666805744171,
+        "a": 1
+      }
+    },
+    "color-neutral-light-900": {
+      "name": "Color/Neutral Light/900",
+      "figmaId": "VariableID:21:6039",
+      "type": "color",
+      "css": "#222222",
+      "rgba": {
+        "r": 0.13333334028720856,
+        "g": 0.13333334028720856,
+        "b": 0.13333334028720856,
+        "a": 1
+      }
+    },
+    "color-neutral-light-1000": {
+      "name": "Color/Neutral Light/1000",
+      "figmaId": "VariableID:21:6036",
+      "type": "color",
+      "css": "#111111",
+      "rgba": {
+        "r": 0.06666667014360428,
+        "g": 0.06666667014360428,
+        "b": 0.06666667014360428,
+        "a": 1
+      }
+    },
+    "color-red-100": {
+      "name": "Color/Red/100",
+      "figmaId": "VariableID:21:6113",
+      "type": "color",
+      "css": "#feeceb",
+      "rgba": {
+        "r": 0.9960784316062927,
+        "g": 0.9254902005195618,
+        "b": 0.9215686321258545,
+        "a": 1
+      }
+    },
+    "color-red-200": {
+      "name": "Color/Red/200",
+      "figmaId": "VariableID:21:6114",
+      "type": "color",
+      "css": "#f9b4af",
+      "rgba": {
+        "r": 0.9764705896377563,
+        "g": 0.7058823704719543,
+        "b": 0.686274528503418,
+        "a": 1
+      }
+    },
+    "color-red-300": {
+      "name": "Color/Red/300",
+      "figmaId": "VariableID:21:6115",
+      "type": "color",
+      "css": "#f68f88",
+      "rgba": {
+        "r": 0.9647058844566345,
+        "g": 0.5607843399047852,
+        "b": 0.5333333611488342,
+        "a": 1
+      }
+    },
+    "color-red-400": {
+      "name": "Color/Red/400",
+      "figmaId": "VariableID:21:6116",
+      "type": "color",
+      "css": "#f36960",
+      "rgba": {
+        "r": 0.9529411792755127,
+        "g": 0.4117647111415863,
+        "b": 0.3764705955982208,
+        "a": 1
+      }
+    },
+    "color-red-500": {
+      "name": "Color/Red/500",
+      "figmaId": "VariableID:21:6117",
+      "type": "color",
+      "css": "#f04438",
+      "rgba": {
+        "r": 0.9411764740943909,
+        "g": 0.2666666805744171,
+        "b": 0.21960784494876862,
+        "a": 1
+      }
+    },
+    "color-red-600": {
+      "name": "Color/Red/600",
+      "figmaId": "VariableID:21:6118",
+      "type": "color",
+      "css": "#d83d32",
+      "rgba": {
+        "r": 0.8470588326454163,
+        "g": 0.239215686917305,
+        "b": 0.19607843458652496,
+        "a": 1
+      }
+    },
+    "color-red-700": {
+      "name": "Color/Red/700",
+      "figmaId": "VariableID:21:6119",
+      "type": "color",
+      "css": "#c0362d",
+      "rgba": {
+        "r": 0.7529411911964417,
+        "g": 0.21176470816135406,
+        "b": 0.1764705926179886,
+        "a": 1
+      }
+    },
+    "color-red-800": {
+      "name": "Color/Red/800",
+      "figmaId": "VariableID:528:78571",
+      "type": "color",
+      "css": "#a83027",
+      "rgba": {
+        "r": 0.658823549747467,
+        "g": 0.1882352977991104,
+        "b": 0.15294118225574493,
+        "a": 1
+      }
+    },
+    "color-red-900": {
+      "name": "Color/Red/900",
+      "figmaId": "VariableID:528:78572",
+      "type": "color",
+      "css": "#902922",
+      "rgba": {
+        "r": 0.5647059082984924,
+        "g": 0.16078431904315948,
+        "b": 0.13333334028720856,
+        "a": 1
+      }
+    },
+    "color-red-1000": {
+      "name": "Color/Red/1000",
+      "figmaId": "VariableID:528:78573",
+      "type": "color",
+      "css": "#78221c",
+      "rgba": {
+        "r": 0.47058823704719543,
+        "g": 0.13333334028720856,
+        "b": 0.10980392247438431,
+        "a": 1
+      }
+    },
+    "color-pink-100": {
+      "name": "Color/Pink/100",
+      "figmaId": "VariableID:21:6092",
+      "type": "color",
+      "css": "#faddeb",
+      "rgba": {
+        "r": 0.9803921580314636,
+        "g": 0.8666666746139526,
+        "b": 0.9215686321258545,
+        "a": 1
+      }
+    },
+    "color-orange-100": {
+      "name": "Color/Orange/100",
+      "figmaId": "VariableID:21:6085",
+      "type": "color",
+      "css": "#fff1c8",
+      "rgba": {
+        "r": 1,
+        "g": 0.9450980424880981,
+        "b": 0.7843137383460999,
+        "a": 1
+      }
+    },
+    "color-yellow-100": {
+      "name": "Color/Yellow/100",
+      "figmaId": "VariableID:27:6127",
+      "type": "color",
+      "css": "#fefecc",
+      "rgba": {
+        "r": 0.9960784316062927,
+        "g": 0.9960784316062927,
+        "b": 0.800000011920929,
+        "a": 1
+      }
+    },
+    "color-yellow-200": {
+      "name": "Color/Yellow/200",
+      "figmaId": "VariableID:27:6128",
+      "type": "color",
+      "css": "#fdfd99",
+      "rgba": {
+        "r": 0.9921568632125854,
+        "g": 0.9921568632125854,
+        "b": 0.6000000238418579,
+        "a": 1
+      }
+    },
+    "color-yellow-300": {
+      "name": "Color/Yellow/300",
+      "figmaId": "VariableID:27:6129",
+      "type": "color",
+      "css": "#fbfb4d",
+      "rgba": {
+        "r": 0.9843137264251709,
+        "g": 0.9843137264251709,
+        "b": 0.3019607961177826,
+        "a": 1
+      }
+    },
+    "color-yellow-400": {
+      "name": "Color/Yellow/400",
+      "figmaId": "VariableID:27:6130",
+      "type": "color",
+      "css": "#feff1e",
+      "rgba": {
+        "r": 0.9960784316062927,
+        "g": 1,
+        "b": 0.11764705926179886,
+        "a": 1
+      }
+    },
+    "color-yellow-500": {
+      "name": "Color/Yellow/500",
+      "figmaId": "VariableID:27:6131",
+      "type": "color",
+      "css": "#f9f900",
+      "rgba": {
+        "r": 0.9764705896377563,
+        "g": 0.9764705896377563,
+        "b": 0,
+        "a": 1
+      }
+    },
+    "color-yellow-600": {
+      "name": "Color/Yellow/600",
+      "figmaId": "VariableID:27:6132",
+      "type": "color",
+      "css": "#e0e000",
+      "rgba": {
+        "r": 0.8784313797950745,
+        "g": 0.8784313797950745,
+        "b": 0,
+        "a": 1
+      }
+    },
+    "color-yellow-700": {
+      "name": "Color/Yellow/700",
+      "figmaId": "VariableID:27:6133",
+      "type": "color",
+      "css": "#c7c700",
+      "rgba": {
+        "r": 0.7803921699523926,
+        "g": 0.7803921699523926,
+        "b": 0,
+        "a": 1
+      }
+    },
+    "color-yellow-800": {
+      "name": "Color/Yellow/800",
+      "figmaId": "VariableID:528:78580",
+      "type": "color",
+      "css": "#aeae00",
+      "rgba": {
+        "r": 0.6823529601097107,
+        "g": 0.6823529601097107,
+        "b": 0,
+        "a": 1
+      }
+    },
+    "color-yellow-900": {
+      "name": "Color/Yellow/900",
+      "figmaId": "VariableID:528:78581",
+      "type": "color",
+      "css": "#959500",
+      "rgba": {
+        "r": 0.5843137502670288,
+        "g": 0.5843137502670288,
+        "b": 0,
+        "a": 1
+      }
+    },
+    "color-yellow-1000": {
+      "name": "Color/Yellow/1000",
+      "figmaId": "VariableID:528:78582",
+      "type": "color",
+      "css": "#7d7d00",
+      "rgba": {
+        "r": 0.4901960790157318,
+        "g": 0.4901960790157318,
+        "b": 0,
+        "a": 1
+      }
+    },
+    "color-orange-200": {
+      "name": "Color/Orange/200",
+      "figmaId": "VariableID:21:6086",
+      "type": "color",
+      "css": "#eec798",
+      "rgba": {
+        "r": 0.9333333373069763,
+        "g": 0.7803921699523926,
+        "b": 0.5960784554481506,
+        "a": 1
+      }
+    },
+    "color-orange-300": {
+      "name": "Color/Orange/300",
+      "figmaId": "VariableID:21:6087",
+      "type": "color",
+      "css": "#e5ac65",
+      "rgba": {
+        "r": 0.8980392217636108,
+        "g": 0.6745098233222961,
+        "b": 0.3960784375667572,
+        "a": 1
+      }
+    },
+    "color-orange-400": {
+      "name": "Color/Orange/400",
+      "figmaId": "VariableID:21:6088",
+      "type": "color",
+      "css": "#dd9033",
+      "rgba": {
+        "r": 0.8666666746139526,
+        "g": 0.5647059082984924,
+        "b": 0.20000000298023224,
+        "a": 1
+      }
+    },
+    "color-orange-500": {
+      "name": "Color/Orange/500",
+      "figmaId": "VariableID:21:6089",
+      "type": "color",
+      "css": "#d47500",
+      "rgba": {
+        "r": 0.8313725590705872,
+        "g": 0.4588235318660736,
+        "b": 0,
+        "a": 1
+      }
+    },
+    "color-orange-600": {
+      "name": "Color/Orange/600",
+      "figmaId": "VariableID:21:6090",
+      "type": "color",
+      "css": "#bf6900",
+      "rgba": {
+        "r": 0.7490196228027344,
+        "g": 0.4117647111415863,
+        "b": 0,
+        "a": 1
+      }
+    },
+    "color-orange-700": {
+      "name": "Color/Orange/700",
+      "figmaId": "VariableID:21:6091",
+      "type": "color",
+      "css": "#aa5e00",
+      "rgba": {
+        "r": 0.6666666865348816,
+        "g": 0.3686274588108063,
+        "b": 0,
+        "a": 1
+      }
+    },
+    "color-orange-800": {
+      "name": "Color/Orange/800",
+      "figmaId": "VariableID:528:78577",
+      "type": "color",
+      "css": "#945200",
+      "rgba": {
+        "r": 0.5803921818733215,
+        "g": 0.32156863808631897,
+        "b": 0,
+        "a": 1
+      }
+    },
+    "color-orange-900": {
+      "name": "Color/Orange/900",
+      "figmaId": "VariableID:528:78578",
+      "type": "color",
+      "css": "#7f4600",
+      "rgba": {
+        "r": 0.49803921580314636,
+        "g": 0.27450981736183167,
+        "b": 0,
+        "a": 1
+      }
+    },
+    "color-orange-1000": {
+      "name": "Color/Orange/1000",
+      "figmaId": "VariableID:528:78579",
+      "type": "color",
+      "css": "#6a3b00",
+      "rgba": {
+        "r": 0.4156862795352936,
+        "g": 0.23137255012989044,
+        "b": 0,
+        "a": 1
+      }
+    },
+    "color-green-100": {
+      "name": "Color/Green/100",
+      "figmaId": "VariableID:21:6069",
+      "type": "color",
+      "css": "#d3ecd1",
+      "rgba": {
+        "r": 0.8274509906768799,
+        "g": 0.9254902005195618,
+        "b": 0.8196078538894653,
+        "a": 1
+      }
+    },
+    "color-dark-green-100": {
+      "name": "Color/Dark Green/100",
+      "figmaId": "VariableID:27:6503",
+      "type": "color",
+      "css": "#ecf9f7",
+      "rgba": {
+        "r": 0.9254902005195618,
+        "g": 0.9764705896377563,
+        "b": 0.9686274528503418,
+        "a": 1
+      }
+    },
+    "color-teal-0": {
+      "name": "Color/Teal/0",
+      "figmaId": "VariableID:528:78559",
+      "type": "color",
+      "css": "#d7f6f6",
+      "rgba": {
+        "r": 0.843137264251709,
+        "g": 0.9647058844566345,
+        "b": 0.9647058844566345,
+        "a": 1
+      }
+    },
+    "color-teal-100": {
+      "name": "Color/Teal/100",
+      "figmaId": "VariableID:528:78560",
+      "type": "color",
+      "css": "#caf3f3",
+      "rgba": {
+        "r": 0.7921568751335144,
+        "g": 0.9529411792755127,
+        "b": 0.9529411792755127,
+        "a": 1
+      }
+    },
+    "color-teal-200": {
+      "name": "Color/Teal/200",
+      "figmaId": "VariableID:528:78561",
+      "type": "color",
+      "css": "#bdf0f0",
+      "rgba": {
+        "r": 0.7411764860153198,
+        "g": 0.9411764740943909,
+        "b": 0.9411764740943909,
+        "a": 1
+      }
+    },
+    "color-teal-300": {
+      "name": "Color/Teal/300",
+      "figmaId": "VariableID:528:78562",
+      "type": "color",
+      "css": "#a2eaea",
+      "rgba": {
+        "r": 0.6352941393852234,
+        "g": 0.9176470637321472,
+        "b": 0.9176470637321472,
+        "a": 1
+      }
+    },
+    "color-teal-400": {
+      "name": "Color/Teal/400",
+      "figmaId": "VariableID:528:78563",
+      "type": "color",
+      "css": "#95e7e7",
+      "rgba": {
+        "r": 0.5843137502670288,
+        "g": 0.9058823585510254,
+        "b": 0.9058823585510254,
+        "a": 1
+      }
+    },
+    "color-teal-500": {
+      "name": "Color/Teal/500",
+      "figmaId": "VariableID:528:78564",
+      "type": "color",
+      "css": "#7ae1e1",
+      "rgba": {
+        "r": 0.47843137383461,
+        "g": 0.8823529481887817,
+        "b": 0.8823529481887817,
+        "a": 1
+      }
+    },
+    "color-teal-600": {
+      "name": "Color/Teal/600",
+      "figmaId": "VariableID:528:78565",
+      "type": "color",
+      "css": "#6ecbcb",
+      "rgba": {
+        "r": 0.4313725531101227,
+        "g": 0.7960784435272217,
+        "b": 0.7960784435272217,
+        "a": 1
+      }
+    },
+    "color-teal-700": {
+      "name": "Color/Teal/700",
+      "figmaId": "VariableID:528:78566",
+      "type": "color",
+      "css": "#559e9e",
+      "rgba": {
+        "r": 0.3333333432674408,
+        "g": 0.6196078658103943,
+        "b": 0.6196078658103943,
+        "a": 1
+      }
+    },
+    "color-teal-800": {
+      "name": "Color/Teal/800",
+      "figmaId": "VariableID:528:78567",
+      "type": "color",
+      "css": "#498787",
+      "rgba": {
+        "r": 0.2862745225429535,
+        "g": 0.529411792755127,
+        "b": 0.529411792755127,
+        "a": 1
+      }
+    },
+    "color-teal-900": {
+      "name": "Color/Teal/900",
+      "figmaId": "VariableID:528:78568",
+      "type": "color",
+      "css": "#3d7171",
+      "rgba": {
+        "r": 0.239215686917305,
+        "g": 0.4431372582912445,
+        "b": 0.4431372582912445,
+        "a": 1
+      }
+    },
+    "color-teal-1000": {
+      "name": "Color/Teal/1000",
+      "figmaId": "VariableID:528:78569",
+      "type": "color",
+      "css": "#315a5a",
+      "rgba": {
+        "r": 0.1921568661928177,
+        "g": 0.3529411852359772,
+        "b": 0.3529411852359772,
+        "a": 1
+      }
+    },
+    "color-dark-green-200": {
+      "name": "Color/Dark Green/200",
+      "figmaId": "VariableID:27:6504",
+      "type": "color",
+      "css": "#abecd1",
+      "rgba": {
+        "r": 0.6705882549285889,
+        "g": 0.9254902005195618,
+        "b": 0.8196078538894653,
+        "a": 1
+      }
+    },
+    "color-dark-green-300": {
+      "name": "Color/Dark Green/300",
+      "figmaId": "VariableID:27:6505",
+      "type": "color",
+      "css": "#7ae1bd",
+      "rgba": {
+        "r": 0.47843137383461,
+        "g": 0.8823529481887817,
+        "b": 0.7411764860153198,
+        "a": 1
+      }
+    },
+    "color-dark-green-400": {
+      "name": "Color/Dark Green/400",
+      "figmaId": "VariableID:27:6506",
+      "type": "color",
+      "css": "#27d1a5",
+      "rgba": {
+        "r": 0.15294118225574493,
+        "g": 0.8196078538894653,
+        "b": 0.6470588445663452,
+        "a": 1
+      }
+    },
+    "color-dark-green-500": {
+      "name": "Color/Dark Green/500",
+      "figmaId": "VariableID:27:6507",
+      "type": "color",
+      "css": "#419572",
+      "rgba": {
+        "r": 0.2549019753932953,
+        "g": 0.5843137502670288,
+        "b": 0.4470588266849518,
+        "a": 1
+      }
+    },
+    "color-dark-green-600": {
+      "name": "Color/Dark Green/600",
+      "figmaId": "VariableID:27:6508",
+      "type": "color",
+      "css": "#34775b",
+      "rgba": {
+        "r": 0.20392157137393951,
+        "g": 0.46666666865348816,
+        "b": 0.35686275362968445,
+        "a": 1
+      }
+    },
+    "color-dark-green-700": {
+      "name": "Color/Dark Green/700",
+      "figmaId": "VariableID:27:6509",
+      "type": "color",
+      "css": "#2e6850",
+      "rgba": {
+        "r": 0.18039216101169586,
+        "g": 0.40784314274787903,
+        "b": 0.3137255012989044,
+        "a": 1
+      }
+    },
+    "color-dark-green-800": {
+      "name": "Color/Dark Green/800",
+      "figmaId": "VariableID:528:78586",
+      "type": "color",
+      "css": "#275944",
+      "rgba": {
+        "r": 0.15294118225574493,
+        "g": 0.3490196168422699,
+        "b": 0.2666666805744171,
+        "a": 1
+      }
+    },
+    "color-dark-green-900": {
+      "name": "Color/Dark Green/900",
+      "figmaId": "VariableID:528:78587",
+      "type": "color",
+      "css": "#214b39",
+      "rgba": {
+        "r": 0.12941177189350128,
+        "g": 0.29411765933036804,
+        "b": 0.2235294133424759,
+        "a": 1
+      }
+    },
+    "color-dark-green-1000": {
+      "name": "Color/Dark Green/1000",
+      "figmaId": "VariableID:528:78588",
+      "type": "color",
+      "css": "#1a3c2e",
+      "rgba": {
+        "r": 0.10196078568696976,
+        "g": 0.23529411852359772,
+        "b": 0.18039216101169586,
+        "a": 1
+      }
+    },
+    "color-light-blue-100": {
+      "name": "Color/Light Blue/100",
+      "figmaId": "VariableID:27:6134",
+      "type": "color",
+      "css": "#e0f2fe",
+      "rgba": {
+        "r": 0.8784313797950745,
+        "g": 0.9490196108818054,
+        "b": 0.9960784316062927,
+        "a": 1
+      }
+    },
+    "color-light-blue-200": {
+      "name": "Color/Light Blue/200",
+      "figmaId": "VariableID:27:6135",
+      "type": "color",
+      "css": "#b9e6fe",
+      "rgba": {
+        "r": 0.7254902124404907,
+        "g": 0.9019607901573181,
+        "b": 0.9960784316062927,
+        "a": 1
+      }
+    },
+    "color-light-blue-300": {
+      "name": "Color/Light Blue/300",
+      "figmaId": "VariableID:27:6136",
+      "type": "color",
+      "css": "#7cd4fd",
+      "rgba": {
+        "r": 0.48627451062202454,
+        "g": 0.8313725590705872,
+        "b": 0.9921568632125854,
+        "a": 1
+      }
+    },
+    "color-light-blue-400": {
+      "name": "Color/Light Blue/400",
+      "figmaId": "VariableID:27:6137",
+      "type": "color",
+      "css": "#36bffa",
+      "rgba": {
+        "r": 0.21176470816135406,
+        "g": 0.7490196228027344,
+        "b": 0.9803921580314636,
+        "a": 1
+      }
+    },
+    "color-light-blue-500": {
+      "name": "Color/Light Blue/500",
+      "figmaId": "VariableID:27:6138",
+      "type": "color",
+      "css": "#0ba5ec",
+      "rgba": {
+        "r": 0.04313725605607033,
+        "g": 0.6470588445663452,
+        "b": 0.9254902005195618,
+        "a": 1
+      }
+    },
+    "color-light-blue-600": {
+      "name": "Color/Light Blue/600",
+      "figmaId": "VariableID:27:6139",
+      "type": "color",
+      "css": "#0a95d4",
+      "rgba": {
+        "r": 0.03921568766236305,
+        "g": 0.5843137502670288,
+        "b": 0.8313725590705872,
+        "a": 1
+      }
+    },
+    "color-light-blue-700": {
+      "name": "Color/Light Blue/700",
+      "figmaId": "VariableID:27:6140",
+      "type": "color",
+      "css": "#0984bd",
+      "rgba": {
+        "r": 0.03529411926865578,
+        "g": 0.5176470875740051,
+        "b": 0.7411764860153198,
+        "a": 1
+      }
+    },
+    "color-light-blue-800": {
+      "name": "Color/Light Blue/800",
+      "figmaId": "VariableID:529:78589",
+      "type": "color",
+      "css": "#0873a5",
+      "rgba": {
+        "r": 0.0313725508749485,
+        "g": 0.45098039507865906,
+        "b": 0.6470588445663452,
+        "a": 1
+      }
+    },
+    "color-light-blue-900": {
+      "name": "Color/Light Blue/900",
+      "figmaId": "VariableID:529:78590",
+      "type": "color",
+      "css": "#07638e",
+      "rgba": {
+        "r": 0.027450980618596077,
+        "g": 0.38823530077934265,
+        "b": 0.5568627715110779,
+        "a": 1
+      }
+    },
+    "color-light-blue-1000": {
+      "name": "Color/Light Blue/1000",
+      "figmaId": "VariableID:529:78591",
+      "type": "color",
+      "css": "#065376",
+      "rgba": {
+        "r": 0.0235294122248888,
+        "g": 0.32549020648002625,
+        "b": 0.4627451002597809,
+        "a": 1
+      }
+    },
+    "color-blue-100": {
+      "name": "Color/Blue/100",
+      "figmaId": "VariableID:21:6078",
+      "type": "color",
+      "css": "#e0eef8",
+      "rgba": {
+        "r": 0.8784313797950745,
+        "g": 0.9333333373069763,
+        "b": 0.9725490212440491,
+        "a": 1
+      }
+    },
+    "color-blue-200": {
+      "name": "Color/Blue/200",
+      "figmaId": "VariableID:21:6079",
+      "type": "color",
+      "css": "#72b3f0",
+      "rgba": {
+        "r": 0.4470588266849518,
+        "g": 0.7019608020782471,
+        "b": 0.9411764740943909,
+        "a": 1
+      }
+    },
+    "color-blue-300": {
+      "name": "Color/Blue/300",
+      "figmaId": "VariableID:21:6080",
+      "type": "color",
+      "css": "#5ba3ed",
+      "rgba": {
+        "r": 0.35686275362968445,
+        "g": 0.6392157077789307,
+        "b": 0.929411768913269,
+        "a": 1
+      }
+    },
+    "color-blue-400": {
+      "name": "Color/Blue/400",
+      "figmaId": "VariableID:21:6081",
+      "type": "color",
+      "css": "#4b94e9",
+      "rgba": {
+        "r": 0.29411765933036804,
+        "g": 0.5803921818733215,
+        "b": 0.9137254953384399,
+        "a": 1
+      }
+    },
+    "color-blue-500": {
+      "name": "Color/Blue/500",
+      "figmaId": "VariableID:21:6082",
+      "type": "color",
+      "css": "#4a90e2",
+      "rgba": {
+        "r": 0.29019609093666077,
+        "g": 0.5647059082984924,
+        "b": 0.886274516582489,
+        "a": 1
+      }
+    },
+    "color-blue-600": {
+      "name": "Color/Blue/600",
+      "figmaId": "VariableID:21:6083",
+      "type": "color",
+      "css": "#336dce",
+      "rgba": {
+        "r": 0.20000000298023224,
+        "g": 0.4274509847164154,
+        "b": 0.8078431487083435,
+        "a": 1
+      }
+    },
+    "color-blue-700": {
+      "name": "Color/Blue/700",
+      "figmaId": "VariableID:21:6084",
+      "type": "color",
+      "css": "#265ebe",
+      "rgba": {
+        "r": 0.14901961386203766,
+        "g": 0.3686274588108063,
+        "b": 0.7450980544090271,
+        "a": 1
+      }
+    },
+    "color-blue-800": {
+      "name": "Color/Blue/800",
+      "figmaId": "VariableID:529:78592",
+      "type": "color",
+      "css": "#34659e",
+      "rgba": {
+        "r": 0.20392157137393951,
+        "g": 0.3960784375667572,
+        "b": 0.6196078658103943,
+        "a": 1
+      }
+    },
+    "color-blue-900": {
+      "name": "Color/Blue/900",
+      "figmaId": "VariableID:529:78593",
+      "type": "color",
+      "css": "#2c5688",
+      "rgba": {
+        "r": 0.1725490242242813,
+        "g": 0.33725491166114807,
+        "b": 0.5333333611488342,
+        "a": 1
+      }
+    },
+    "color-blue-1000": {
+      "name": "Color/Blue/1000",
+      "figmaId": "VariableID:529:78594",
+      "type": "color",
+      "css": "#254871",
+      "rgba": {
+        "r": 0.14509804546833038,
+        "g": 0.2823529541492462,
+        "b": 0.4431372582912445,
+        "a": 1
+      }
+    },
+    "color-green-200": {
+      "name": "Color/Green/200",
+      "figmaId": "VariableID:21:6068",
+      "type": "color",
+      "css": "#81cc7b",
+      "rgba": {
+        "r": 0.5058823823928833,
+        "g": 0.800000011920929,
+        "b": 0.48235294222831726,
+        "a": 1
+      }
+    },
+    "color-green-300": {
+      "name": "Color/Green/300",
+      "figmaId": "VariableID:21:6067",
+      "type": "color",
+      "css": "#6fc569",
+      "rgba": {
+        "r": 0.43529412150382996,
+        "g": 0.772549033164978,
+        "b": 0.4117647111415863,
+        "a": 1
+      }
+    },
+    "color-green-400": {
+      "name": "Color/Green/400",
+      "figmaId": "VariableID:21:6066",
+      "type": "color",
+      "css": "#5dbd56",
+      "rgba": {
+        "r": 0.364705890417099,
+        "g": 0.7411764860153198,
+        "b": 0.33725491166114807,
+        "a": 1
+      }
+    },
+    "color-green-500": {
+      "name": "Color/Green/500",
+      "figmaId": "VariableID:21:6034",
+      "type": "color",
+      "css": "#4bb643",
+      "rgba": {
+        "r": 0.29411765933036804,
+        "g": 0.7137255072593689,
+        "b": 0.26274511218070984,
+        "a": 1
+      }
+    },
+    "color-green-600": {
+      "name": "Color/Green/600",
+      "figmaId": "VariableID:21:6048",
+      "type": "color",
+      "css": "#44a43c",
+      "rgba": {
+        "r": 0.2666666805744171,
+        "g": 0.6431372761726379,
+        "b": 0.23529411852359772,
+        "a": 1
+      }
+    },
+    "color-green-700": {
+      "name": "Color/Green/700",
+      "figmaId": "VariableID:21:6065",
+      "type": "color",
+      "css": "#3c9236",
+      "rgba": {
+        "r": 0.23529411852359772,
+        "g": 0.572549045085907,
+        "b": 0.21176470816135406,
+        "a": 1
+      }
+    },
+    "color-green-800": {
+      "name": "Color/Green/800",
+      "figmaId": "VariableID:528:78583",
+      "type": "color",
+      "css": "#357f2f",
+      "rgba": {
+        "r": 0.2078431397676468,
+        "g": 0.49803921580314636,
+        "b": 0.18431372940540314,
+        "a": 1
+      }
+    },
+    "color-green-900": {
+      "name": "Color/Green/900",
+      "figmaId": "VariableID:528:78584",
+      "type": "color",
+      "css": "#2d6d28",
+      "rgba": {
+        "r": 0.1764705926179886,
+        "g": 0.4274509847164154,
+        "b": 0.1568627506494522,
+        "a": 1
+      }
+    },
+    "color-green-1000": {
+      "name": "Color/Green/1000",
+      "figmaId": "VariableID:528:78585",
+      "type": "color",
+      "css": "#1e491b",
+      "rgba": {
+        "r": 0.11764705926179886,
+        "g": 0.2862745225429535,
+        "b": 0.10588235408067703,
+        "a": 1
+      }
+    },
+    "color-pink-200": {
+      "name": "Color/Pink/200",
+      "figmaId": "VariableID:21:6093",
+      "type": "color",
+      "css": "#f0abce",
+      "rgba": {
+        "r": 0.9411764740943909,
+        "g": 0.6705882549285889,
+        "b": 0.8078431487083435,
+        "a": 1
+      }
+    },
+    "color-pink-300": {
+      "name": "Color/Pink/300",
+      "figmaId": "VariableID:21:6094",
+      "type": "color",
+      "css": "#e062a1",
+      "rgba": {
+        "r": 0.8784313797950745,
+        "g": 0.3843137323856354,
+        "b": 0.6313725709915161,
+        "a": 1
+      }
+    },
+    "color-pink-400": {
+      "name": "Color/Pink/400",
+      "figmaId": "VariableID:21:6095",
+      "type": "color",
+      "css": "#d63385",
+      "rgba": {
+        "r": 0.8392156958580017,
+        "g": 0.20000000298023224,
+        "b": 0.5215686559677124,
+        "a": 1
+      }
+    },
+    "color-pink-500": {
+      "name": "Color/Pink/500",
+      "figmaId": "VariableID:21:6096",
+      "type": "color",
+      "css": "#cc0066",
+      "rgba": {
+        "r": 0.800000011920929,
+        "g": 0,
+        "b": 0.4000000059604645,
+        "a": 1
+      }
+    },
+    "color-pink-600": {
+      "name": "Color/Pink/600",
+      "figmaId": "VariableID:21:6097",
+      "type": "color",
+      "css": "#b8005c",
+      "rgba": {
+        "r": 0.7215686440467834,
+        "g": 0,
+        "b": 0.3607843220233917,
+        "a": 1
+      }
+    },
+    "color-pink-700": {
+      "name": "Color/Pink/700",
+      "figmaId": "VariableID:21:6098",
+      "type": "color",
+      "css": "#a30052",
+      "rgba": {
+        "r": 0.6392157077789307,
+        "g": 0,
+        "b": 0.32156863808631897,
+        "a": 1
+      }
+    },
+    "color-pink-800": {
+      "name": "Color/Pink/800",
+      "figmaId": "VariableID:528:78574",
+      "type": "color",
+      "css": "#8f0047",
+      "rgba": {
+        "r": 0.5607843399047852,
+        "g": 0,
+        "b": 0.27843138575553894,
+        "a": 1
+      }
+    },
+    "color-pink-900": {
+      "name": "Color/Pink/900",
+      "figmaId": "VariableID:528:78575",
+      "type": "color",
+      "css": "#7a003d",
+      "rgba": {
+        "r": 0.47843137383461,
+        "g": 0,
+        "b": 0.239215686917305,
+        "a": 1
+      }
+    },
+    "color-pink-1000": {
+      "name": "Color/Pink/1000",
+      "figmaId": "VariableID:528:78576",
+      "type": "color",
+      "css": "#660033",
+      "rgba": {
+        "r": 0.4000000059604645,
+        "g": 0,
+        "b": 0.20000000298023224,
+        "a": 1
+      }
+    },
+    "color-blue-grey-100": {
+      "name": "Color/Blue Grey/100",
+      "figmaId": "VariableID:21:6106",
+      "type": "color",
+      "css": "#ebf2f8",
+      "rgba": {
+        "r": 0.9215686321258545,
+        "g": 0.9490196108818054,
+        "b": 0.9725490212440491,
+        "a": 1
+      }
+    },
+    "color-purple-100": {
+      "name": "Color/Purple/100",
+      "figmaId": "VariableID:27:6120",
+      "type": "color",
+      "css": "#f4ebff",
+      "rgba": {
+        "r": 0.95686274766922,
+        "g": 0.9215686321258545,
+        "b": 1,
+        "a": 1
+      }
+    },
+    "color-purple-200": {
+      "name": "Color/Purple/200",
+      "figmaId": "VariableID:27:6121",
+      "type": "color",
+      "css": "#e9d7fe",
+      "rgba": {
+        "r": 0.9137254953384399,
+        "g": 0.843137264251709,
+        "b": 0.9960784316062927,
+        "a": 1
+      }
+    },
+    "color-purple-300": {
+      "name": "Color/Purple/300",
+      "figmaId": "VariableID:27:6122",
+      "type": "color",
+      "css": "#d6bbfb",
+      "rgba": {
+        "r": 0.8392156958580017,
+        "g": 0.7333333492279053,
+        "b": 0.9843137264251709,
+        "a": 1
+      }
+    },
+    "color-purple-400": {
+      "name": "Color/Purple/400",
+      "figmaId": "VariableID:27:6123",
+      "type": "color",
+      "css": "#b692f6",
+      "rgba": {
+        "r": 0.7137255072593689,
+        "g": 0.572549045085907,
+        "b": 0.9647058844566345,
+        "a": 1
+      }
+    },
+    "color-purple-500": {
+      "name": "Color/Purple/500",
+      "figmaId": "VariableID:27:6124",
+      "type": "color",
+      "css": "#9e77ed",
+      "rgba": {
+        "r": 0.6196078658103943,
+        "g": 0.46666666865348816,
+        "b": 0.929411768913269,
+        "a": 1
+      }
+    },
+    "color-purple-600": {
+      "name": "Color/Purple/600",
+      "figmaId": "VariableID:27:6125",
+      "type": "color",
+      "css": "#8e6bd5",
+      "rgba": {
+        "r": 0.5568627715110779,
+        "g": 0.41960784792900085,
+        "b": 0.8352941274642944,
+        "a": 1
+      }
+    },
+    "color-purple-700": {
+      "name": "Color/Purple/700",
+      "figmaId": "VariableID:27:6126",
+      "type": "color",
+      "css": "#7e5fbe",
+      "rgba": {
+        "r": 0.4941176474094391,
+        "g": 0.37254902720451355,
+        "b": 0.7450980544090271,
+        "a": 1
+      }
+    },
+    "color-purple-800": {
+      "name": "Color/Purple/800",
+      "figmaId": "VariableID:530:78598",
+      "type": "color",
+      "css": "#6f53a6",
+      "rgba": {
+        "r": 0.43529412150382996,
+        "g": 0.32549020648002625,
+        "b": 0.6509804129600525,
+        "a": 1
+      }
+    },
+    "color-purple-900": {
+      "name": "Color/Purple/900",
+      "figmaId": "VariableID:530:78599",
+      "type": "color",
+      "css": "#5f478e",
+      "rgba": {
+        "r": 0.37254902720451355,
+        "g": 0.27843138575553894,
+        "b": 0.5568627715110779,
+        "a": 1
+      }
+    },
+    "color-purple-1000": {
+      "name": "Color/Purple/1000",
+      "figmaId": "VariableID:530:78600",
+      "type": "color",
+      "css": "#4f3c77",
+      "rgba": {
+        "r": 0.30980393290519714,
+        "g": 0.23529411852359772,
+        "b": 0.46666666865348816,
+        "a": 1
+      }
+    },
+    "color-blue-grey-200": {
+      "name": "Color/Blue Grey/200",
+      "figmaId": "VariableID:21:6107",
+      "type": "color",
+      "css": "#a4b2bf",
+      "rgba": {
+        "r": 0.6431372761726379,
+        "g": 0.6980392336845398,
+        "b": 0.7490196228027344,
+        "a": 1
+      }
+    },
+    "color-blue-grey-300": {
+      "name": "Color/Blue Grey/300",
+      "figmaId": "VariableID:21:6108",
+      "type": "color",
+      "css": "#8599a9",
+      "rgba": {
+        "r": 0.5215686559677124,
+        "g": 0.6000000238418579,
+        "b": 0.6627451181411743,
+        "a": 1
+      }
+    },
+    "color-blue-grey-400": {
+      "name": "Color/Blue Grey/400",
+      "figmaId": "VariableID:21:6109",
+      "type": "color",
+      "css": "#768c9f",
+      "rgba": {
+        "r": 0.4627451002597809,
+        "g": 0.5490196347236633,
+        "b": 0.6235294342041016,
+        "a": 1
+      }
+    },
+    "color-blue-grey-500": {
+      "name": "Color/Blue Grey/500",
+      "figmaId": "VariableID:21:6110",
+      "type": "color",
+      "css": "#677f94",
+      "rgba": {
+        "r": 0.40392157435417175,
+        "g": 0.49803921580314636,
+        "b": 0.5803921818733215,
+        "a": 1
+      }
+    },
+    "color-blue-grey-600": {
+      "name": "Color/Blue Grey/600",
+      "figmaId": "VariableID:21:6111",
+      "type": "color",
+      "css": "#5d7285",
+      "rgba": {
+        "r": 0.364705890417099,
+        "g": 0.4470588266849518,
+        "b": 0.5215686559677124,
+        "a": 1
+      }
+    },
+    "color-blue-grey-700": {
+      "name": "Color/Blue Grey/700",
+      "figmaId": "VariableID:21:6112",
+      "type": "color",
+      "css": "#526676",
+      "rgba": {
+        "r": 0.32156863808631897,
+        "g": 0.4000000059604645,
+        "b": 0.4627451002597809,
+        "a": 1
+      }
+    },
+    "color-blue-grey-800": {
+      "name": "Color/Blue Grey/800",
+      "figmaId": "VariableID:530:78595",
+      "type": "color",
+      "css": "#485968",
+      "rgba": {
+        "r": 0.2823529541492462,
+        "g": 0.3490196168422699,
+        "b": 0.40784314274787903,
+        "a": 1
+      }
+    },
+    "color-blue-grey-900": {
+      "name": "Color/Blue Grey/900",
+      "figmaId": "VariableID:530:78596",
+      "type": "color",
+      "css": "#3e4c59",
+      "rgba": {
+        "r": 0.24313725531101227,
+        "g": 0.2980392277240753,
+        "b": 0.3490196168422699,
+        "a": 1
+      }
+    },
+    "color-blue-grey-1000": {
+      "name": "Color/Blue Grey/1000",
+      "figmaId": "VariableID:530:78597",
+      "type": "color",
+      "css": "#34404a",
+      "rgba": {
+        "r": 0.20392157137393951,
+        "g": 0.250980406999588,
+        "b": 0.29019609093666077,
+        "a": 1
+      }
+    }
+  },
+  "generatedAt": "2026-05-18T17:56:43.722Z"
+}
